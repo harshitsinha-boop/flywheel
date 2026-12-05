@@ -38,6 +38,19 @@
   ],
   "label": "Counterfactual estimate (assumes SR skill transfers; in-sample smoothed rates). Not a causal result."
  },
+ "routing_holdout": {
+  "mean_uplift_pp": 13.48,
+  "ci95_pp": [
+   12.24,
+   14.71
+  ],
+  "test_n": 225,
+  "observed_activation_when_assigned_to_recommended": 0.4,
+  "n_recommended": 15,
+  "observed_activation_otherwise": 0.448,
+  "n_otherwise": 210,
+  "label": "Counterfactual estimate. Rates are fitted on earlier deals and applied to later ones; assumes rep skill transfers and ignores that reps were not randomly assigned. The observed split is confounded."
+ },
  "sentiment": {
   "model": "cardiffnlp/twitter-xlm-roberta-base-sentiment",
   "n_reviews_scored": 1654,
