@@ -1,0 +1,70 @@
+{
+ "model_a": {
+  "auc": 0.658,
+  "baseline_origin_only_auc": 0.619,
+  "test_n": 2400,
+  "test_won": 273,
+  "split": "time-based, first 70% of first_contact_date train / last 30% test",
+  "features": [
+   "origin",
+   "landing_page (train-only target encoding)",
+   "weekday",
+   "month"
+  ]
+ },
+ "model_b": {
+  "auc": 0.611,
+  "precision_at_top_quartile_non_activators": 0.696,
+  "base_rate_non_activation": 0.556,
+  "train_n": 523,
+  "test_n": 225,
+  "activation_base_rate_train": 0.421,
+  "split": "time-based on won_date, deals with >=90 days of observation only",
+  "caveat": "Only 45% of won deals map to sellers in the public Olist orders sample; a deal with no orders is labelled not activated, which may under-count real activation.",
+  "top_features": {
+   "business_type_reseller": 0.105,
+   "lead_type_offline": 0.088,
+   "lead_type_online_big": 0.08,
+   "business_segment_household_utilities": 0.078,
+   "business_segment_car_accessories": 0.042,
+   "lead_behaviour_profile_eagle": 0.037
+  }
+ },
+ "routing": {
+  "mean_uplift_pp": 14.5,
+  "ci95_pp": [
+   13.85,
+   15.14
+  ],
+  "label": "Counterfactual estimate (assumes SR skill transfers; in-sample smoothed rates). Not a causal result."
+ },
+ "sentiment": {
+  "model": "lexicon+stars",
+  "n_reviews_scored": 1654,
+  "agreement_with_stars_1to5": 0.989,
+  "eval_n": 1534,
+  "note": "Held-out = all scored non-3-star reviews (model is zero-shot, never trained on this data)."
+ },
+ "early_warning": {
+  "recall_never_activated_flagged_by_day30": 0.64,
+  "false_alarm_rate": 0.206,
+  "n_never_activated": 428,
+  "rule": "no first sale by day 30 AND activation score below median",
+  "caveat": "In-sample score; ground truth shaped by the Olist sample coverage."
+ },
+ "data": {
+  "mqls": 8000,
+  "won": 842,
+  "won_with_orders": 379,
+  "as_of": "2018-10-17",
+  "activation_window_days": 90,
+  "stage_counts": {
+   "Dormant": 466,
+   "At risk": 221,
+   "First sale": 66,
+   "Growing": 53,
+   "Signed": 30,
+   "Catalogue live": 6
+  }
+ }
+}
