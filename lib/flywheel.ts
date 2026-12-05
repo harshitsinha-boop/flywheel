@@ -25,7 +25,7 @@ export function funnelCallouts(rows: FunnelRow[]): Callout[] {
   if (!all) return [];
   const out: Callout[] = [];
   const winRate = all.won / all.mqls, actRate = all.activated / Math.max(1, all.won);
-  const origins = rows.filter((r) => r.dimension === 'origin' && r.mqls >= 100);
+  const origins = rows.filter((r) => r.dimension === 'origin' && r.mqls >= 100 && r.key !== 'unknown');
   const withRates = origins.map((o) => ({ ...o, win: o.won / o.mqls, act: o.activated / Math.max(1, o.won) }));
   const best = [...withRates].sort((a, b) => b.win - a.win)[0];
   const worstAct = [...withRates.filter((o) => o.won >= 30)].sort((a, b) => a.act - b.act)[0];
@@ -64,21 +64,37 @@ export async function leadInbox(limit = 60): Promise<LeadRow[]> {
   // origin -> lead_type mix from signed deals (origin is known at MQL time; lead_type only after qualification)
   const mix = await query<any>(`SELECT l.origin, d.lead_type, count(*) n FROM deals d JOIN leads l ON l.mql_id = d.mql_id GROUP BY 1,2`);
   const { rates } = await repRates();
-  const reps = Array.from(new Set(rates.map((r) => r.sr_id)));
   const mixBy: Record<string, Record<string, number>> = {};
   for (const m of mix) (mixBy[m.origin] ??= {})[m.lead_type] = Number(m.n);
-  return leads.map((l) => {
+  // Capacity-aware: leads are processed best-first and each goes to the best-scoring rep who still has room
+  // (an equal share of today's inbox among reps with a real track record). Otherwise one star rep would get everything.
+  const eligible = repsWithHistory(rates);
+  const cap = Math.ceil(leads.length / Math.max(1, eligible.length));
+  const load: Record<string, number> = Object.fromEntries(eligible.map((r) => [r, 0]));
+  const out: LeadRow[] = [];
+  for (const l of leads) {
     const m = mixBy[l.origin] ?? {}; const total = Object.values(m).reduce((a, b) => a + b, 0) || 1;
     const score = (sr: string) => Object.entries(m).reduce((s, [lt, n]) => s + (n / total) * (rates.find((r) => r.sr_id === sr && r.lead_type === lt)?.rate ?? 0), 0);
-    const best = [...reps].sort((a, b) => score(b) - score(a))[0];
-    const top = Object.entries(m).sort((a, b) => b[1] - a[1])[0];
-    return {
+    const ranked = [...eligible].sort((a, b) => score(b) - score(a));
+    const top = ranked[0];
+    const pick = ranked.find((r) => load[r] < cap) ?? top;
+    load[pick]++;
+    const mostly = Object.entries(m).sort((a, b) => b[1] - a[1])[0];
+    out.push({
       mql_id: l.mql_id, origin: l.origin, landing_page_id: l.landing_page_id, first_contact_date: l.first_contact_date, win_score: Number(l.win_score), why: safeJson(l.why),
-      sr_id: l.assigned_sr ?? best, sr_name: repName(l.assigned_sr ?? best), assigned: !!l.assigned_sr,
-      rep_why: `${repName(best)} has the best expected activation (${(score(best) * 100).toFixed(0)}%) for '${l.origin.replace(/_/g, ' ')}' leads${top ? `, which mostly qualify as ${top[0].replace(/_/g, ' ')}` : ''}.`,
+      sr_id: l.assigned_sr ?? pick, sr_name: repName(l.assigned_sr ?? pick), assigned: !!l.assigned_sr,
+      rep_why: `${repName(pick)} has an expected activation of ${(score(pick) * 100).toFixed(0)}% for '${l.origin.replace(/_/g, ' ')}' leads${mostly ? `, which mostly qualify as ${mostly[0].replace(/_/g, ' ')}` : ''}.${pick !== top ? ` ${repName(top)} scores highest (${(score(top) * 100).toFixed(0)}%) but already has a full share of today's inbox.` : ' Best record of all reps.'}`,
       state: l.state, step: Number(l.step), last_touch_at: l.last_touch_at,
-    };
-  });
+    });
+  }
+  return out;
+}
+/** Reps with at least 15 signed deals (smaller samples are too noisy to route on). */
+function repsWithHistory(rates: RepRate[]): string[] {
+  const n: Record<string, number> = {};
+  for (const r of rates) n[r.sr_id] = (n[r.sr_id] ?? 0) + r.n;
+  const ok = Object.keys(n).filter((k) => n[k] >= 15);
+  return ok.length ? ok : Object.keys(n);
 }
 export const safeJson = (s: string | null): string[] => { try { const v = JSON.parse(s ?? '[]'); return Array.isArray(v) ? v.map(String) : []; } catch { return []; } };
 

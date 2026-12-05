@@ -13,10 +13,10 @@ export function FunnelClient({ rows, callouts }: { rows: FunnelRow[]; callouts: 
   const all = rows.find((r) => r.dimension === 'overall');
   if (!all) return <CCard><CCardBody><EmptyState title="No funnel data" text="Load the demo data from the Home page." /></CCardBody></CCard>;
   const steps = [
-    { name: 'Leads (MQLs)', n: all.mqls, base: all.mqls },
-    { name: 'Signed (won)', n: all.won, base: all.mqls },
-    { name: 'First sale ≤ 90 days', n: all.activated, base: all.won },
-    { name: 'Repeat (3+ orders)', n: all.repeat, base: all.won },
+    { name: 'Leads (MQLs)', n: all.mqls, base: all.mqls, of: 'leads' },
+    { name: 'Signed (won)', n: all.won, base: all.mqls, of: 'leads' },
+    { name: 'First sale ≤ 90 days', n: all.activated, base: all.won, of: 'signed' },
+    { name: 'Repeat (3+ orders)', n: all.repeat, base: all.won, of: 'signed' },
   ];
   const origin = rows.filter((r) => r.dimension === 'origin' && r.mqls >= 60).sort((a, b) => b.mqls - a.mqls);
   const seg = rows.filter((r) => r.dimension === 'segment' && r.won >= 15).sort((a, b) => b.won - a.won);
@@ -37,7 +37,7 @@ export function FunnelClient({ rows, callouts }: { rows: FunnelRow[]; callouts: 
       <CCard className="mb-4" data-tour="funnel-steps"><CCardBody>
         {steps.map((s) => (
           <div key={s.name} className="mb-3">
-            <div className="d-flex justify-content-between small"><b>{s.name}</b><span>{s.n.toLocaleString()} · {pct(s.n, s.base)} of previous stage base</span></div>
+            <div className="d-flex justify-content-between small"><b>{s.name}</b><span>{s.n.toLocaleString()} · {pct(s.n, s.base)} of {s.of}</span></div>
             <div className="progress" style={{ height: 22 }} role="img" aria-label={`${s.name}: ${s.n}`}><div className="progress-bar" style={{ width: `${Math.max(1.5, (s.n / all.mqls) * 100)}%` }} /></div>
           </div>
         ))}
