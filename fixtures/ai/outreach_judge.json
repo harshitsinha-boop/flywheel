@@ -1,0 +1,11 @@
+{
+ "task": "outreach_judge",
+ "responses": {
+  "default": {
+   "personalisation": 3,
+   "clarity": 4,
+   "cta": 4,
+   "reason": "Recorded demo response; run with AI_MODE=live for a real judgement."
+  }
+ }
+}

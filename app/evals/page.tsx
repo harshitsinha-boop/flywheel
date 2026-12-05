@@ -12,11 +12,10 @@ export default async function EvalsPage() {
   return (
     <>
       <h1 className="h3">Evals – how well does it actually work?</h1>
-      <p className="small"><span className="badge bg-secondary">template demo</span> These results are for the example churn demo that ships with the starter.</p>
       <p className="text-body-secondary">Every number on the home page comes from this table. Evals are repeatable tests: re-run them any time with <code>npm run eval</code>.
         Last run: {rows[0] ? new Date(rows[0].run_at).toUTCString() : 'never'} · AI mode: <b>{aiMode()}</b></p>
       <CCard><CCardBody>{rows.length ? <EvalsTable rows={rows} /> : <EvalsEmpty />}</CCardBody></CCard>
-      <p className="small text-body-secondary mt-3">Honest caveat: scores are measured on the same simulated data they were trained on, so treat them as a demonstration of the method, not a production benchmark.</p>
+      <p className="small text-body-secondary mt-3">Honest caveats: lead and activation models are scored on a time-based hold-out (later leads and deals than the training data), but the data is one marketplace in Brazil over about a year. Only 45% of won deals appear in the public orders sample, so activation labels are noisy. The routing uplift is a counterfactual estimate, not a measured outcome. A metric marked below target is a real miss: targets were set from what the use case needs, not tuned to results.</p>
     </>
   );
 }

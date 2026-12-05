@@ -34,6 +34,11 @@ export const reviewSchema = z.object({
 });
 export type WeeklyReview = z.infer<typeof reviewSchema>;
 
+export const judgeSchema = z.object({
+  personalisation: z.number().min(1).max(5), clarity: z.number().min(1).max(5), cta: z.number().min(1).max(5), reason: z.string(),
+});
+export type Judge = z.infer<typeof judgeSchema>;
+
 export interface LeadFacts {
   mql_id: string;
   origin: string;
@@ -90,3 +95,7 @@ export const generateWeeklyReview = (digest: string) =>
 
 export const ORIGINS = ['organic_search', 'paid_search', 'social', 'unknown', 'direct_traffic', 'email', 'referral', 'other', 'display', 'other_publicities'] as const;
 export const THEMES = ['late delivery', 'wrong or missing item', 'damaged or defective', 'great packaging / quality', 'fast and as described', 'seller never replied', 'none'] as const;
+
+/** LLM judge for outreach drafts (live mode only in the evals; the mock fixture exists so the app never needs a key). */
+export const generateJudge = (facts: string[], message: string) =>
+  generateJSON(`You are a strict reviewer of outreach messages. Facts available about the lead: ${facts.join('; ')}.\nScore 1-5 for: personalisation (uses the facts without inventing), clarity, and call-to-action.\nMessage: \"\"\"${message}\"\"\"`, judgeSchema, { task: 'outreach_judge', key: 'default', tier: 'smart' });

@@ -7,7 +7,7 @@ import { runAgent } from '../../lib/agent';
 
 export default class AgentProvider {
   id() {
-    return 'app-agent';
+    return 'outreach-agent';
   }
   async callApi(prompt: string) {
     try {

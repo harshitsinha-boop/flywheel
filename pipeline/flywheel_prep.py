@@ -128,6 +128,24 @@ for _, r in d.iterrows():
 R = pd.DataFrame(rt); R["uplift"] = R.recommended_rate - R.actual_rate
 bs = [rng.choice(R.uplift.values, len(R)).mean() for _ in range(1000)]
 metrics["routing"] = {"mean_uplift_pp": round(float(R.uplift.mean() * 100), 2), "ci95_pp": [round(float(np.percentile(bs, 2.5) * 100), 2), round(float(np.percentile(bs, 97.5) * 100), 2)], "label": "Counterfactual estimate (assumes SR skill transfers; in-sample smoothed rates). Not a causal result."}
+# held-out routing: rates estimated on the first 70% of observable deals (by won_date), evaluated on the rest
+eo_s = eo.sort_values("won_date"); k_ = int(len(eo_s) * 0.7); trn, tst = eo_s.iloc[:k_], eo_s.iloc[k_:]
+ov_t = trn.activated_90.mean(); prior_t = {lt: g.activated_90.mean() for lt, g in trn.groupby("lead_type")}
+tt = trn.groupby(["sr_id", "lead_type"]).activated_90.agg(["sum", "count"])
+def sm_t(sr, lt):
+    p = prior_t.get(lt, ov_t)
+    if (sr, lt) in tt.index: sm_, n_ = tt.loc[(sr, lt)]
+    else: sm_, n_ = 0, 0
+    return (sm_ + p * 6) / (n_ + 6)
+srs_t = sorted(trn.sr_id.unique())
+hold = []
+for _, r in tst.iterrows():
+    best = max(srs_t, key=lambda x: sm_t(x, r.lead_type))
+    hold.append({"actual": sm_t(r.sr_id, r.lead_type), "rec": sm_t(best, r.lead_type), "same": int(best == r.sr_id), "y": int(r.activated_90)})
+H = pd.DataFrame(hold); H["u"] = H.rec - H.actual
+bs_h = [rng.choice(H.u.values, len(H)).mean() for _ in range(2000)]
+same, diff = H[H.same == 1], H[H.same == 0]
+metrics["routing_holdout"] = {"mean_uplift_pp": round(float(H.u.mean() * 100), 2), "ci95_pp": [round(float(np.percentile(bs_h, 2.5) * 100), 2), round(float(np.percentile(bs_h, 97.5) * 100), 2)], "test_n": int(len(H)), "observed_activation_when_assigned_to_recommended": round(float(same.y.mean()), 3) if len(same) else None, "n_recommended": int(len(same)), "observed_activation_otherwise": round(float(diff.y.mean()), 3) if len(diff) else None, "n_otherwise": int(len(diff)), "label": "Counterfactual estimate. Rates are fitted on earlier deals and applied to later ones; assumes rep skill transfers and ignores that reps were not randomly assigned. The observed split is confounded."}
 R["why"] = R.apply(lambda r: f"{r.recommended_sr[:6]} activates ~{r.recommended_rate:.0%} of '{r.lead_type}' partners vs ~{r.actual_rate:.0%} for the assigned SR (smoothed)", axis=1)
 
 # ---------- Reviews: sentiment + themes for signed sellers ----------
@@ -143,15 +161,20 @@ def lex(t, stars):
     t = t.lower(); s = sum(w in t for w in POS) - sum(w in t for w in NEG) + (stars - 3) * 0.7
     return ("positive" if s > 0.5 else "negative" if s < -0.5 else "neutral"), float(np.tanh(s / 2))
 mode = "lexicon+stars"
+CACHE = ROOT / "data" / "sentiment_cache.csv"   # model outputs are cached so reruns of the pipeline take seconds
 if not ARGS.no_hf:
     try:
-        from transformers import pipeline as hf
-        clf = hf("text-classification", model="cardiffnlp/twitter-xlm-roberta-base-sentiment", top_k=None, truncation=True, max_length=128)
-        outs = clf(rv.text.tolist(), batch_size=32)
-        lab, sc = [], []
-        for o in outs:
-            m = {x["label"].lower(): x["score"] for x in o}; lab.append(max(m, key=m.get)); sc.append(m.get("positive", 0) - m.get("negative", 0))
-        rv["sent"], rv["sent_score"] = lab, sc; mode = "cardiffnlp/twitter-xlm-roberta-base-sentiment"
+        cache = pd.read_csv(CACHE).set_index("review_id") if CACHE.exists() else pd.DataFrame(columns=["sent", "sent_score"])
+        todo = rv[~rv.review_id.isin(cache.index)]
+        if len(todo):
+            # score in a fresh process: torch + sklearn in one process can deadlock on macOS (duplicate OpenMP runtimes)
+            import subprocess, tempfile
+            tmp = Path(tempfile.mkdtemp()) / "todo.csv"; todo[["review_id", "text"]].to_csv(tmp, index=False)
+            r_ = subprocess.run([sys.executable, "-I", str(ROOT / "pipeline" / "sentiment_score.py"), str(tmp), str(CACHE)], check=False)
+            if r_.returncode != 0: raise RuntimeError("sentiment_score.py failed")
+            cache = pd.read_csv(CACHE).set_index("review_id")
+        rv["sent"] = rv.review_id.map(cache["sent"]); rv["sent_score"] = rv.review_id.map(cache["sent_score"].astype(float))
+        mode = "cardiffnlp/twitter-xlm-roberta-base-sentiment"
     except Exception as e:
         print("HF sentiment unavailable, falling back:", repr(e)[:200], file=sys.stderr)
 if mode == "lexicon+stars":

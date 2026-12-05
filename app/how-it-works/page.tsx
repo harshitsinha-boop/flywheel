@@ -11,15 +11,18 @@ export const dynamic = 'force-dynamic';
 export const metadata = { title: 'How it works' };
 
 const DIAGRAM = `flowchart LR
+  O[(Olist data<br/>leads · deals · orders · reviews)] --> P[Offline Python pipeline<br/>lead model · activation model<br/>routing · xlm-roberta sentiment]
+  P -->|clean CSVs| DB[(Postgres<br/>PGlite local · Neon prod)]
   U([You in the browser]) --> UI[Next.js UI<br/>CoreUI components]
   UI --> API[API routes<br/>serverless]
-  API --> DB[(Postgres<br/>PGlite local · Neon prod)]
-  API --> AI{{AI layer<br/>cache + queue}}
+  API --> DB
+  API --> AI{{AI layer<br/>cache + queue + guard}}
   AI -->|mock| FX[Saved fixtures]
-  AI -->|live| G[Gemini API]
-  P[Offline Python pipeline<br/>pandas · scikit-learn] -->|clean CSVs| DB
-  E[Evals] --> DB
-  DB --> UI`;
+  AI -->|live| G[Gemini]
+  API --> OUT[Integrations<br/>WhatsApp · Resend · Slack]
+  OUT --> OB[(Outbox log)]
+  CR[Vercel cron<br/>daily rescue · weekly review] --> API
+  E[Evals + promptfoo red-team] --> DB`;
 
 export default async function HowItWorks() {
   const evals = await listEvals().catch(() => []);

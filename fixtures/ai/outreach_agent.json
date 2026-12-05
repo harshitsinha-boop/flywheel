@@ -1,0 +1,6 @@
+{
+  "task": "outreach_agent",
+  "responses": {
+    "default": { "reply": "Hi! Thanks for your interest in selling with us. We help new sellers set up their catalogue and prepare for a first order. Would a short onboarding call this week suit you?" }
+  }
+}

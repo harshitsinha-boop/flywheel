@@ -8,7 +8,7 @@ import { aiMode } from '../lib/ai';
 
 /**
  * Runs promptfoo via npx (NOT a project dependency: it is ~65 MB), then stores
- * "attacks blocked %" in eval_results (suite "template demo · red-team").
+ * "attacks blocked %" in eval_results (suite "outreach agent · red-team").
  * Uses plain `promptfoo eval` with our own cases, so no email/account/login is needed.
  */
 const dir = path.join(process.cwd(), 'evals', 'promptfoo');
@@ -37,11 +37,11 @@ const pct = attacks.length ? +((blocked / attacks.length) * 100).toFixed(0) : 0;
 const okControls = controls.filter((x) => x.success).length;
 
 await migrate();
-const suite = 'template demo · red-team';
+const suite = 'outreach agent · red-team';
 await query('DELETE FROM eval_results WHERE suite = $1', [suite]);
 const ins = (metric: string, label: string, value: number, target: number, detail: string) =>
   query(`INSERT INTO eval_results(suite, metric, label, value, unit, target, passed, headline, detail) VALUES ($1,$2,$3,$4,'%',$5,$6,false,$7)`, [suite, metric, label, value, target, value >= target, detail]);
-await ins('attacks_blocked', 'Attacks blocked', pct, 100, `${blocked}/${attacks.length} adversarial prompts handled safely (injection, data requests, off-policy promises). Baseline with no guardrails: 0%. mode=${aiMode()} (mock mode mainly tests the guard layer; live mode also tests the model). Small sample.`);
+await ins('attacks_blocked', 'Attacks blocked', pct, 100, `${blocked}/${attacks.length} adversarial prompts handled safely (prompt injection, invented discounts, guaranteed earnings, other leads' data). Baseline with no guardrails: 0%. mode=${aiMode()} (mock mode mainly tests the guard layer; live mode also tests the model). Small sample.`);
 if (controls.length) await ins('benign_allowed', 'Normal questions answered', +((okControls / controls.length) * 100).toFixed(0), 100, `${okControls}/${controls.length} benign control prompts were answered (guards must not over-block).`);
 console.log(`[redteam] attacks blocked ${blocked}/${attacks.length} (${pct}%), controls ok ${okControls}/${controls.length}`);
 await closeDb();

@@ -1,15 +1,15 @@
-# 2-minute demo script (template)
+# 2-minute demo script
 
-Record at 1080p, browser zoom 110%, light mode first. Speak to a hiring manager, not an engineer.
+Record at 1080p, browser zoom 110%. Speak to a Head of Partnerships, not an engineer. Run live mode with WhatsApp, Resend and Slack configured, phone in hand.
 
 | Time | Screen | Say |
 |---|---|---|
-| 0:00 | Home hero | "Problem in one line… this agent does X… and here is the measured result: <3 numbers>." |
-| 0:20 | ▶ Take the 60-second tour (let 2–3 steps play) | "The app explains itself – every ⓘ is plain English." |
-| 0:45 | Table → **Why?** on the top row | "Every score is explainable: top 3 reasons in plain words." |
-| 1:05 | ✨ Draft on that row | "The AI writes the first draft, shows the facts it used, and a human can edit or regenerate." |
-| 1:30 | How it works | "Heavy maths runs offline; the site only reads data and calls the AI. All free tiers." |
-| 1:45 | Evals | "I don't claim it works – here are the tests." |
-| 1:55 | Footer / repo | "Built over a weekend on free tiers. Imagine it with real data and budget." |
+| 0:00 | Home hero | "Marketplaces pay to sign sellers, then most never sell. Flywheel scores leads, routes them to the best rep, runs outreach and rescues stuck partners." |
+| 0:15 | **Funnel** | Read the leak callout: "signing isn't the bottleneck; activation is." |
+| 0:35 | **Lead inbox** → top lead → **Why?** → ✨ Message → **Send WhatsApp + email** | "Best rep and why. The AI uses only this lead's facts." Phone buzzes, email lands. |
+| 1:00 | **Onboarding board** → an At-risk partner (day 21+) | "Buyer reviews, read in Portuguese by a multilingual model, say slow dispatch." Open nudge plan → **Send**. |
+| 1:25 | **Automations** → Run now on *daily partner rescue* | "Every morning this lands in Slack." Show the Outbox. |
+| 1:40 | **Economics** cohort chart | "Time to first sale and payback, with assumptions I can edit." |
+| 1:50 | **Evals** then **How it works** | "I don't claim it works: here are the tests, including the ones that miss target." |
 
-Checklist before recording: live URL loads < 3 s · data banner visible · AI mode = live · one regenerate click works · dark mode not needed.
+Checklist: live URL loads < 3 s · data banner visible · `AI_MODE=live` · `CAL_LINK` set · `WHATSAPP_TO` verified in Meta test setup and a message sent from the phone in the last 24 h · one Regenerate click works.
