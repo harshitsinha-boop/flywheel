@@ -1,7 +1,8 @@
 'use client';
 import { useEffect, useState } from 'react';
 import { CBadge, CCard, CCardBody, CCloseButton, CCol, CFormSelect, COffcanvas, COffcanvasBody, COffcanvasHeader, COffcanvasTitle, CRow } from '@coreui/react';
-import { STAGES, type PartnerRow } from '@/lib/flywheel';
+import { STAGES } from '@/lib/stages';
+import type { PartnerRow } from '@/lib/flywheel';
 import { ChartCard } from '@/components/ChartCard';
 import { Explain } from '@/components/ExplainTooltip';
 import { SendPanel } from '@/components/SendPanel';

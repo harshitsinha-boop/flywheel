@@ -5,7 +5,7 @@ import { getRate, type FxRate } from './integrations/fx';
 const num = (v: unknown) => (v === null || v === undefined ? null : Number(v));
 export const repName = (id: string | null | undefined) => (id ? `Rep ${id.slice(0, 4).toUpperCase()}` : 'Unassigned');
 export const AS_OF = '2018-10-17'; // last order in the Olist sample = the demo's "today"
-export const STAGES = ['Signed', 'Catalogue live', 'First sale', 'Growing', 'At risk', 'Dormant'] as const;
+export { STAGES } from './stages';
 
 export async function fxBrlInr(): Promise<FxRate> {
   try { return await getRate('BRL', 'INR'); } catch { return { rate: 15.5, date: '2026-12-01', source: 'fallback' }; }
