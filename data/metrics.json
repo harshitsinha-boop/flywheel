@@ -39,9 +39,9 @@
   "label": "Counterfactual estimate (assumes SR skill transfers; in-sample smoothed rates). Not a causal result."
  },
  "sentiment": {
-  "model": "lexicon+stars",
+  "model": "cardiffnlp/twitter-xlm-roberta-base-sentiment",
   "n_reviews_scored": 1654,
-  "agreement_with_stars_1to5": 0.989,
+  "agreement_with_stars_1to5": 0.844,
   "eval_n": 1534,
   "note": "Held-out = all scored non-3-star reviews (model is zero-shot, never trained on this data)."
  },
