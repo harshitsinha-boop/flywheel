@@ -1,6 +1,9 @@
 numpy
 pandas
 scikit-learn
-# add per app as needed:
-# lightgbm
-# statsmodels
+# sentiment (optional; falls back to stars+lexicon with --no-hf):
+torch
+transformers
+tiktoken
+protobuf
+sentencepiece

@@ -23,7 +23,7 @@
     "eval": "tsx evals/harness.ts",
     "smoke": "tsx scripts/smoke-test.ts",
     "setup:keys": "tsx scripts/setup-keys.ts",
-    "data:prep": "if [ -x .venv/bin/python ]; then .venv/bin/python pipeline/example_prep.py; else python3 pipeline/example_prep.py; fi",
+    "data:prep": "if [ -x .venv/bin/python ]; then .venv/bin/python pipeline/flywheel_prep.py; else python3 pipeline/flywheel_prep.py; fi",
     "eval:redteam": "tsx scripts/eval-redteam.ts",
     "docs:integrations": "tsx scripts/gen-integrations-docs.ts",
     "send:test": "tsx scripts/test-send.ts"

@@ -22,7 +22,7 @@ async function get(p: string) {
 
 await check('home page', async () => { const t = await (await get('/')).text(); if (!/Take the 60-second tour/.test(t)) throw new Error('hero missing'); });
 await check('how-it-works page', async () => { await get('/how-it-works'); });
-await check('/api/health', async () => { const j: any = await (await get('/api/health')).json(); if (!j.ok) throw new Error(JSON.stringify(j)); return `db=${j.db} rows=${j.accounts}`; });
+await check('/api/health', async () => { const j: any = await (await get('/api/health')).json(); if (!j.ok) throw new Error(JSON.stringify(j)); return `db=${j.db} rows=${j.leads}`; });
 await check('data API', async () => { const j: any = await (await get('/api/example/entities')).json(); if (!j.rows?.length) throw new Error('no rows – load data'); return `${j.rows.length} rows`; });
 await check('AI action', async () => {
   const { rows }: any = await (await get('/api/example/entities')).json();

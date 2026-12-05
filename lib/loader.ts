@@ -41,6 +41,9 @@ export async function loadProcessed(): Promise<Record<string, number>> {
     if (!/^[a-z_][a-z0-9_]*$/.test(table)) continue;
     const [header, ...rows] = parseCsv(fs.readFileSync(path.join(dir, f), 'utf8'));
     if (!header) continue;
+    // touches has a SERIAL id; sequences/touches are live state: only seed them when empty
+    if ((table === 'touches' || table === 'sequences') && (await tableCount(table)) > 0) continue;
+    if (!rows.length) { out[table] = 0; continue; }
     await query(`TRUNCATE ${table}`);
     const cols = header.map((h) => h.trim());
     const BATCH = Math.max(1, Math.floor(30000 / cols.length));
@@ -62,6 +65,6 @@ export async function loadProcessed(): Promise<Record<string, number>> {
 export async function ensureDemoData(): Promise<{ migrated: string[]; loaded: Record<string, number> }> {
   const migrated = await migrate();
   let loaded: Record<string, number> = {};
-  if ((await tableCount('accounts')) === 0) loaded = await loadProcessed();
+  if ((await tableCount('leads')) === 0) loaded = await loadProcessed();
   return { migrated, loaded };
 }
