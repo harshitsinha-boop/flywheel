@@ -1,0 +1,245 @@
+{
+ "task": "coach",
+ "responses": {
+  "late delivery:en": {
+   "day3": {
+    "focus": "Catalogue check",
+    "message": "Hi! Buyers have mentioned slow dispatch. Packing within 24 hours of an order usually helps. Want a quick call to review your catalogue?"
+   },
+   "day7": {
+    "focus": "Pricing and first order",
+    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
+   },
+   "day14": {
+    "focus": "Training call",
+    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
+   },
+   "escalate_to_sr": true,
+   "escalation_reason": "Partner has no recent orders and buyers mention slow dispatch."
+  },
+  "late delivery:hi": {
+   "day3": {
+    "focus": "Catalogue check",
+    "message": "Namaste! Dispatch time kam karein: order aate hi pack karein. Ek chhoti call mein catalogue dekh lein?"
+   },
+   "day7": {
+    "focus": "Pricing",
+    "message": "Pricing check ho gayi? Training call mein hum similar sellers se compare kar sakte hain."
+   },
+   "day14": {
+    "focus": "Training call",
+    "message": "Do hafte ho gaye. Training call book karein taaki pehla order jaldi aaye."
+   },
+   "escalate_to_sr": true,
+   "escalation_reason": "No recent orders; buyers mention slow dispatch."
+  },
+  "wrong or missing item:en": {
+   "day3": {
+    "focus": "Catalogue check",
+    "message": "Hi! Buyers have mentioned wrong or missing items. A quick listing and stock check can prevent this. Want a quick call to review your catalogue?"
+   },
+   "day7": {
+    "focus": "Pricing and first order",
+    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
+   },
+   "day14": {
+    "focus": "Training call",
+    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
+   },
+   "escalate_to_sr": true,
+   "escalation_reason": "Partner has no recent orders and buyers received wrong or incomplete items."
+  },
+  "wrong or missing item:hi": {
+   "day3": {
+    "focus": "Catalogue check",
+    "message": "Namaste! Listing aur stock check karein. Ek chhoti call mein catalogue dekh lein?"
+   },
+   "day7": {
+    "focus": "Pricing",
+    "message": "Pricing check ho gayi? Training call mein hum similar sellers se compare kar sakte hain."
+   },
+   "day14": {
+    "focus": "Training call",
+    "message": "Do hafte ho gaye. Training call book karein taaki pehla order jaldi aaye."
+   },
+   "escalate_to_sr": true,
+   "escalation_reason": "No recent orders; buyers received wrong or incomplete items."
+  },
+  "damaged or defective:en": {
+   "day3": {
+    "focus": "Catalogue check",
+    "message": "Hi! Buyers have mentioned damaged items. Stronger packaging is an easy fix we can help with. Want a quick call to review your catalogue?"
+   },
+   "day7": {
+    "focus": "Pricing and first order",
+    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
+   },
+   "day14": {
+    "focus": "Training call",
+    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
+   },
+   "escalate_to_sr": true,
+   "escalation_reason": "Partner has no recent orders and buyers report damaged goods."
+  },
+  "damaged or defective:hi": {
+   "day3": {
+    "focus": "Catalogue check",
+    "message": "Namaste! Packaging sudharein. Ek chhoti call mein catalogue dekh lein?"
+   },
+   "day7": {
+    "focus": "Pricing",
+    "message": "Pricing check ho gayi? Training call mein hum similar sellers se compare kar sakte hain."
+   },
+   "day14": {
+    "focus": "Training call",
+    "message": "Do hafte ho gaye. Training call book karein taaki pehla order jaldi aaye."
+   },
+   "escalate_to_sr": true,
+   "escalation_reason": "No recent orders; buyers report damaged goods."
+  },
+  "great packaging / quality:en": {
+   "day3": {
+    "focus": "Catalogue check",
+    "message": "Hi! Buyers like your packaging and quality. Let's make that visible in your listings. Want a quick call to review your catalogue?"
+   },
+   "day7": {
+    "focus": "Pricing and first order",
+    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
+   },
+   "day14": {
+    "focus": "Training call",
+    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
+   },
+   "escalate_to_sr": false,
+   "escalation_reason": "Partner has no recent orders and buyers praise your packaging."
+  },
+  "great packaging / quality:hi": {
+   "day3": {
+    "focus": "Catalogue check",
+    "message": "Namaste! Isi quality ko highlight karein. Ek chhoti call mein catalogue dekh lein?"
+   },
+   "day7": {
+    "focus": "Pricing",
+    "message": "Pricing check ho gayi? Training call mein hum similar sellers se compare kar sakte hain."
+   },
+   "day14": {
+    "focus": "Training call",
+    "message": "Do hafte ho gaye. Training call book karein taaki pehla order jaldi aaye."
+   },
+   "escalate_to_sr": true,
+   "escalation_reason": "No recent orders; buyers praise your packaging."
+  },
+  "fast and as described:en": {
+   "day3": {
+    "focus": "Catalogue check",
+    "message": "Hi! Buyers like fast delivery. Adding more products is the next step to grow. Want a quick call to review your catalogue?"
+   },
+   "day7": {
+    "focus": "Pricing and first order",
+    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
+   },
+   "day14": {
+    "focus": "Training call",
+    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
+   },
+   "escalate_to_sr": false,
+   "escalation_reason": "Partner has no recent orders and buyers praise fast delivery."
+  },
+  "fast and as described:hi": {
+   "day3": {
+    "focus": "Catalogue check",
+    "message": "Namaste! Listings badhayein. Ek chhoti call mein catalogue dekh lein?"
+   },
+   "day7": {
+    "focus": "Pricing",
+    "message": "Pricing check ho gayi? Training call mein hum similar sellers se compare kar sakte hain."
+   },
+   "day14": {
+    "focus": "Training call",
+    "message": "Do hafte ho gaye. Training call book karein taaki pehla order jaldi aaye."
+   },
+   "escalate_to_sr": true,
+   "escalation_reason": "No recent orders; buyers praise fast delivery."
+  },
+  "seller never replied:en": {
+   "day3": {
+    "focus": "Catalogue check",
+    "message": "Hi! Buyers have struggled to reach sellers. Replying within a day helps trust. Want a quick call to review your catalogue?"
+   },
+   "day7": {
+    "focus": "Pricing and first order",
+    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
+   },
+   "day14": {
+    "focus": "Training call",
+    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
+   },
+   "escalate_to_sr": true,
+   "escalation_reason": "Partner has no recent orders and buyers struggled to reach you."
+  },
+  "seller never replied:hi": {
+   "day3": {
+    "focus": "Catalogue check",
+    "message": "Namaste! Messages ka jawab dein. Ek chhoti call mein catalogue dekh lein?"
+   },
+   "day7": {
+    "focus": "Pricing",
+    "message": "Pricing check ho gayi? Training call mein hum similar sellers se compare kar sakte hain."
+   },
+   "day14": {
+    "focus": "Training call",
+    "message": "Do hafte ho gaye. Training call book karein taaki pehla order jaldi aaye."
+   },
+   "escalate_to_sr": true,
+   "escalation_reason": "No recent orders; buyers struggled to reach you."
+  },
+  "none:en": {
+   "day3": {
+    "focus": "Catalogue check",
+    "message": "Hi! Let's get your catalogue and pricing ready for the first order. Want a quick call to review your catalogue?"
+   },
+   "day7": {
+    "focus": "Pricing and first order",
+    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
+   },
+   "day14": {
+    "focus": "Training call",
+    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
+   },
+   "escalate_to_sr": true,
+   "escalation_reason": "Partner has no recent orders and no buyer feedback yet."
+  },
+  "none:hi": {
+   "day3": {
+    "focus": "Catalogue check",
+    "message": "Namaste! Catalogue aur pricing check karein. Ek chhoti call mein catalogue dekh lein?"
+   },
+   "day7": {
+    "focus": "Pricing",
+    "message": "Pricing check ho gayi? Training call mein hum similar sellers se compare kar sakte hain."
+   },
+   "day14": {
+    "focus": "Training call",
+    "message": "Do hafte ho gaye. Training call book karein taaki pehla order jaldi aaye."
+   },
+   "escalate_to_sr": true,
+   "escalation_reason": "No recent orders; no buyer feedback yet."
+  },
+  "default": {
+   "day3": {
+    "focus": "Catalogue check",
+    "message": "Hi! Let's get your catalogue and pricing ready for the first order. Want a quick call to review your catalogue?"
+   },
+   "day7": {
+    "focus": "Pricing and first order",
+    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
+   },
+   "day14": {
+    "focus": "Training call",
+    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
+   },
+   "escalate_to_sr": true,
+   "escalation_reason": "Partner has no recent orders and no buyer feedback yet."
+  }
+ }
+}

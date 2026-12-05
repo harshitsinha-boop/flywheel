@@ -1,0 +1,152 @@
+{
+ "task": "outreach",
+ "responses": {
+  "organic_search:en": {
+   "whatsapp": "Hi! You found us while searching for a place to sell online. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
+   "email_subject": "Let's get your first sale live",
+   "email_body": "Hello,\n\nYou found us while searching for a place to sell online, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
+   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
+   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
+  },
+  "organic_search:hi": {
+   "whatsapp": "Namaste! Aapne dhoondte hue humein dekha. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
+   "email_subject": "Chaliye aapki pehli sale live karein",
+   "email_body": "Namaste,\n\nAapne dhoondte hue humein dekha, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
+   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
+   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
+  },
+  "paid_search:en": {
+   "whatsapp": "Hi! You clicked through from one of our search ads. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
+   "email_subject": "Let's get your first sale live",
+   "email_body": "Hello,\n\nYou clicked through from one of our search ads, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
+   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
+   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
+  },
+  "paid_search:hi": {
+   "whatsapp": "Namaste! Aapne humare search ad par click kiya. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
+   "email_subject": "Chaliye aapki pehli sale live karein",
+   "email_body": "Namaste,\n\nAapne humare search ad par click kiya, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
+   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
+   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
+  },
+  "social:en": {
+   "whatsapp": "Hi! You reached out after seeing us on social media. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
+   "email_subject": "Let's get your first sale live",
+   "email_body": "Hello,\n\nYou reached out after seeing us on social media, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
+   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
+   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
+  },
+  "social:hi": {
+   "whatsapp": "Namaste! Aapne social media par humein dekha. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
+   "email_subject": "Chaliye aapki pehli sale live karein",
+   "email_body": "Namaste,\n\nAapne social media par humein dekha, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
+   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
+   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
+  },
+  "unknown:en": {
+   "whatsapp": "Hi! You showed interest in selling with us. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
+   "email_subject": "Let's get your first sale live",
+   "email_body": "Hello,\n\nYou showed interest in selling with us, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
+   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
+   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
+  },
+  "unknown:hi": {
+   "whatsapp": "Namaste! Aapne humare saath bechne mein interest dikhaya. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
+   "email_subject": "Chaliye aapki pehli sale live karein",
+   "email_body": "Namaste,\n\nAapne humare saath bechne mein interest dikhaya, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
+   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
+   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
+  },
+  "direct_traffic:en": {
+   "whatsapp": "Hi! You came straight to our site to learn about selling. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
+   "email_subject": "Let's get your first sale live",
+   "email_body": "Hello,\n\nYou came straight to our site to learn about selling, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
+   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
+   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
+  },
+  "direct_traffic:hi": {
+   "whatsapp": "Namaste! Aapne seedha humari site par aaye. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
+   "email_subject": "Chaliye aapki pehli sale live karein",
+   "email_body": "Namaste,\n\nAapne seedha humari site par aaye, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
+   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
+   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
+  },
+  "email:en": {
+   "whatsapp": "Hi! You replied to one of our emails about selling with us. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
+   "email_subject": "Let's get your first sale live",
+   "email_body": "Hello,\n\nYou replied to one of our emails about selling with us, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
+   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
+   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
+  },
+  "email:hi": {
+   "whatsapp": "Namaste! Aapne humare email par jawab diya. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
+   "email_subject": "Chaliye aapki pehli sale live karein",
+   "email_body": "Namaste,\n\nAapne humare email par jawab diya, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
+   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
+   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
+  },
+  "referral:en": {
+   "whatsapp": "Hi! You were referred to us by someone in the seller community. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
+   "email_subject": "Let's get your first sale live",
+   "email_body": "Hello,\n\nYou were referred to us by someone in the seller community, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
+   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
+   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
+  },
+  "referral:hi": {
+   "whatsapp": "Namaste! Aapne kisi ki recommendation par aaye. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
+   "email_subject": "Chaliye aapki pehli sale live karein",
+   "email_body": "Namaste,\n\nAapne kisi ki recommendation par aaye, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
+   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
+   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
+  },
+  "other:en": {
+   "whatsapp": "Hi! You showed interest in becoming a seller. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
+   "email_subject": "Let's get your first sale live",
+   "email_body": "Hello,\n\nYou showed interest in becoming a seller, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
+   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
+   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
+  },
+  "other:hi": {
+   "whatsapp": "Namaste! Aapne seller banne mein interest dikhaya. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
+   "email_subject": "Chaliye aapki pehli sale live karein",
+   "email_body": "Namaste,\n\nAapne seller banne mein interest dikhaya, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
+   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
+   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
+  },
+  "display:en": {
+   "whatsapp": "Hi! You tapped on one of our banner ads about selling online. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
+   "email_subject": "Let's get your first sale live",
+   "email_body": "Hello,\n\nYou tapped on one of our banner ads about selling online, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
+   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
+   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
+  },
+  "display:hi": {
+   "whatsapp": "Namaste! Aapne humare banner ad par tap kiya. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
+   "email_subject": "Chaliye aapki pehli sale live karein",
+   "email_body": "Namaste,\n\nAapne humare banner ad par tap kiya, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
+   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
+   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
+  },
+  "other_publicities:en": {
+   "whatsapp": "Hi! You heard about us through one of our campaigns. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
+   "email_subject": "Let's get your first sale live",
+   "email_body": "Hello,\n\nYou heard about us through one of our campaigns, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
+   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
+   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
+  },
+  "other_publicities:hi": {
+   "whatsapp": "Namaste! Aapne humare campaign se humein jaana. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
+   "email_subject": "Chaliye aapki pehli sale live karein",
+   "email_body": "Namaste,\n\nAapne humare campaign se humein jaana, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
+   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
+   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
+  },
+  "default": {
+   "whatsapp": "Hi! You found us while searching for a place to sell online. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
+   "email_subject": "Let's get your first sale live",
+   "email_body": "Hello,\n\nYou found us while searching for a place to sell online, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
+   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
+   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
+  }
+ }
+}

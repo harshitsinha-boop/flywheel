@@ -1,0 +1,18 @@
+{
+ "task": "weekly_review",
+ "responses": {
+  "default": {
+   "headline": "Activation, not acquisition, is the constraint: most signed partners never make a first sale.",
+   "highlights": [
+    "Funnel: roughly 1 in 10 MQLs signs, and fewer than half of signed partners sell within 90 days.",
+    "Sources: organic and paid search bring volume; check which origins sign and activate best.",
+    "Reps: activation rates differ by rep and lead type, so routing matters."
+   ],
+   "decisions": [
+    "Put a day-3 onboarding call in front of every new partner.",
+    "Route offline and industry leads to the reps with the best activation record.",
+    "Review Dormant partners weekly and decide which to rescue or close."
+   ]
+  }
+ }
+}
