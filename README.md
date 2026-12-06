@@ -2,7 +2,7 @@
 [![CI](https://github.com/harshitsinha-boop/flywheel/actions/workflows/ci.yml/badge.svg)](https://github.com/harshitsinha-boop/flywheel/actions/workflows/ci.yml)
 > Sign the right partners and get them to their first sale fast. An AI engine that scores supply-side leads, routes them to a rep, runs WhatsApp + email outreach, and rescues new partners before they go quiet.
 
-**Live demo:** _add after deploy_ · **Demo video:** _add_ · Script: [`docs/DEMO.md`](docs/DEMO.md)
+**Live demo:** https://flywheel-lovat-theta.vercel.app · **Demo video:** _add_ · Script: [`docs/DEMO.md`](docs/DEMO.md)
 
 ## The problem
 Marketplaces pay to sign sellers, then lose most of them before a first sale. In the Olist data, **842 of 8,000 leads signed (10.5%) and only about 39% of signed partners have a first sale within 90 days** (in the public orders sample). Signing isn't the bottleneck; activation is.
