@@ -1,5 +1,5 @@
 # Flywheel
-[![CI](https://github.com/YOUR-USER/flywheel/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR-USER/flywheel/actions/workflows/ci.yml)
+[![CI](https://github.com/harshitsinha-boop/flywheel/actions/workflows/ci.yml/badge.svg)](https://github.com/harshitsinha-boop/flywheel/actions/workflows/ci.yml)
 > Sign the right partners and get them to their first sale fast. An AI engine that scores supply-side leads, routes them to a rep, runs WhatsApp + email outreach, and rescues new partners before they go quiet.
 
 **Live demo:** _add after deploy_ · **Demo video:** _add_ · Script: [`docs/DEMO.md`](docs/DEMO.md)

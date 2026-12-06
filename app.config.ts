@@ -5,7 +5,7 @@
 export const APP = {
   name: 'Flywheel',
   tagline: 'Sign the right partners and get them to their first sale fast.',
-  repoUrl: 'https://github.com/YOUR-USER/flywheel',
+  repoUrl: 'https://github.com/harshitsinha-boop/flywheel',
   problem: 'Marketplaces pay to sign sellers, then lose most of them before a first sale: reps chase the wrong leads and new partners go quiet.',
   agent: 'An AI engine scores supply-side leads, routes each to the best rep, runs WhatsApp + email outreach, and rescues new partners before they go quiet.',
   dataNote: {
