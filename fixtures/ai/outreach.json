@@ -1,152 +1,152 @@
 {
- "task": "outreach",
- "responses": {
-  "organic_search:en": {
-   "whatsapp": "Hi! You found us while searching for a place to sell online. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
-   "email_subject": "Let's get your first sale live",
-   "email_body": "Hello,\n\nYou found us while searching for a place to sell online, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
-   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
-   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
-  },
-  "organic_search:hi": {
-   "whatsapp": "Namaste! Aapne dhoondte hue humein dekha. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
-   "email_subject": "Chaliye aapki pehli sale live karein",
-   "email_body": "Namaste,\n\nAapne dhoondte hue humein dekha, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
-   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
-   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
-  },
-  "paid_search:en": {
-   "whatsapp": "Hi! You clicked through from one of our search ads. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
-   "email_subject": "Let's get your first sale live",
-   "email_body": "Hello,\n\nYou clicked through from one of our search ads, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
-   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
-   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
-  },
-  "paid_search:hi": {
-   "whatsapp": "Namaste! Aapne humare search ad par click kiya. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
-   "email_subject": "Chaliye aapki pehli sale live karein",
-   "email_body": "Namaste,\n\nAapne humare search ad par click kiya, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
-   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
-   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
-  },
-  "social:en": {
-   "whatsapp": "Hi! You reached out after seeing us on social media. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
-   "email_subject": "Let's get your first sale live",
-   "email_body": "Hello,\n\nYou reached out after seeing us on social media, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
-   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
-   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
-  },
-  "social:hi": {
-   "whatsapp": "Namaste! Aapne social media par humein dekha. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
-   "email_subject": "Chaliye aapki pehli sale live karein",
-   "email_body": "Namaste,\n\nAapne social media par humein dekha, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
-   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
-   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
-  },
-  "unknown:en": {
-   "whatsapp": "Hi! You showed interest in selling with us. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
-   "email_subject": "Let's get your first sale live",
-   "email_body": "Hello,\n\nYou showed interest in selling with us, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
-   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
-   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
-  },
-  "unknown:hi": {
-   "whatsapp": "Namaste! Aapne humare saath bechne mein interest dikhaya. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
-   "email_subject": "Chaliye aapki pehli sale live karein",
-   "email_body": "Namaste,\n\nAapne humare saath bechne mein interest dikhaya, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
-   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
-   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
-  },
-  "direct_traffic:en": {
-   "whatsapp": "Hi! You came straight to our site to learn about selling. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
-   "email_subject": "Let's get your first sale live",
-   "email_body": "Hello,\n\nYou came straight to our site to learn about selling, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
-   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
-   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
-  },
-  "direct_traffic:hi": {
-   "whatsapp": "Namaste! Aapne seedha humari site par aaye. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
-   "email_subject": "Chaliye aapki pehli sale live karein",
-   "email_body": "Namaste,\n\nAapne seedha humari site par aaye, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
-   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
-   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
-  },
-  "email:en": {
-   "whatsapp": "Hi! You replied to one of our emails about selling with us. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
-   "email_subject": "Let's get your first sale live",
-   "email_body": "Hello,\n\nYou replied to one of our emails about selling with us, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
-   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
-   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
-  },
-  "email:hi": {
-   "whatsapp": "Namaste! Aapne humare email par jawab diya. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
-   "email_subject": "Chaliye aapki pehli sale live karein",
-   "email_body": "Namaste,\n\nAapne humare email par jawab diya, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
-   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
-   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
-  },
-  "referral:en": {
-   "whatsapp": "Hi! You were referred to us by someone in the seller community. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
-   "email_subject": "Let's get your first sale live",
-   "email_body": "Hello,\n\nYou were referred to us by someone in the seller community, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
-   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
-   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
-  },
-  "referral:hi": {
-   "whatsapp": "Namaste! Aapne kisi ki recommendation par aaye. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
-   "email_subject": "Chaliye aapki pehli sale live karein",
-   "email_body": "Namaste,\n\nAapne kisi ki recommendation par aaye, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
-   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
-   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
-  },
-  "other:en": {
-   "whatsapp": "Hi! You showed interest in becoming a seller. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
-   "email_subject": "Let's get your first sale live",
-   "email_body": "Hello,\n\nYou showed interest in becoming a seller, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
-   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
-   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
-  },
-  "other:hi": {
-   "whatsapp": "Namaste! Aapne seller banne mein interest dikhaya. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
-   "email_subject": "Chaliye aapki pehli sale live karein",
-   "email_body": "Namaste,\n\nAapne seller banne mein interest dikhaya, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
-   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
-   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
-  },
-  "display:en": {
-   "whatsapp": "Hi! You tapped on one of our banner ads about selling online. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
-   "email_subject": "Let's get your first sale live",
-   "email_body": "Hello,\n\nYou tapped on one of our banner ads about selling online, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
-   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
-   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
-  },
-  "display:hi": {
-   "whatsapp": "Namaste! Aapne humare banner ad par tap kiya. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
-   "email_subject": "Chaliye aapki pehli sale live karein",
-   "email_body": "Namaste,\n\nAapne humare banner ad par tap kiya, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
-   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
-   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
-  },
-  "other_publicities:en": {
-   "whatsapp": "Hi! You heard about us through one of our campaigns. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
-   "email_subject": "Let's get your first sale live",
-   "email_body": "Hello,\n\nYou heard about us through one of our campaigns, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
-   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
-   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
-  },
-  "other_publicities:hi": {
-   "whatsapp": "Namaste! Aapne humare campaign se humein jaana. Hum naye sellers ko catalogue live karne aur pehli sale tak pahunchne mein help karte hain. Is hafte 20 minute ki onboarding call rakhein?",
-   "email_subject": "Chaliye aapki pehli sale live karein",
-   "email_body": "Namaste,\n\nAapne humare campaign se humein jaana, aur hum aapki madad karna chahenge. Hamari onboarding team catalogue banane, pricing check karne aur pehle order ki taiyari mein guide karti hai. Neeche diye link se apna time chun lijiye.\n\nDhanyavaad,\nPartnerships team",
-   "followup_d3": "Namaste, bas check kar rahe the. Products list karne mein koi sawaal ho to batayein, ek chhoti call se kaam ho jayega.",
-   "followup_d7": "Aakhri yaad dilana: agar online bechna abhi bhi plan mein hai, to ek chhoti call mein hum setup kara denge. Kabhi bhi reply karein."
-  },
-  "default": {
-   "whatsapp": "Hi! You found us while searching for a place to sell online. We help new sellers get their catalogue live and make a first sale quickly. Want a 20-minute onboarding call this week?",
-   "email_subject": "Let's get your first sale live",
-   "email_body": "Hello,\n\nYou found us while searching for a place to sell online, and we'd love to help you get started. Our onboarding team walks new sellers through setting up a catalogue, checking pricing and preparing for the first order. A short call is the quickest way to see if we're a fit. Use the link below to pick a time that suits you.\n\nWarm regards,\nPartnerships team",
-   "followup_d3": "Hi again! Just checking in, happy to answer any questions about listing your products. A quick call can sort most of it out.",
-   "followup_d7": "Last nudge from us: if selling online is still on your list, we can help you set up in one short call. Reply anytime."
+  "task": "outreach",
+  "responses": {
+    "organic_search:en": {
+      "whatsapp": "Hello! We noticed you recently found our platform through your online search. We are excited to connect with sellers like you and explore a partnership. Reply to this message to start the conversation today!",
+      "email_subject": "Exploring a partnership with our marketplace",
+      "email_body": "Hello, we noticed you recently found our marketplace via an online search. We are always looking to connect with fantastic new sellers to see how we can help you reach a wider audience. Our team would love to learn more about your offerings and discuss how a partnership could support your business goals. Please let us know when you would be available for a brief introductory chat.",
+      "followup_d3": "Hi again! Just following up on our previous message about partnering on our marketplace, following your recent online search. Let us know if you would like to connect.",
+      "followup_d7": "Hello, checking in one last time regarding a potential seller partnership following your recent online search. Reach out whenever you are ready to chat!"
+    },
+    "organic_search:hi": {
+      "whatsapp": "Hi! Dekha ki aap hamare platform par recently aaye ho organic search ke zariye. Main partnerships team se hoon aur hum aapke jaise sellers ke sath milkar kaam karna chahte hain. Kya aap kuch waqt nikal kar baat karna pasand karenge? Reply karke batayein.",
+      "email_subject": "Aapka swagat hai hamare seller network par",
+      "email_body": "Hello! Humne dekha ki aap recently hamare platform par organic search ke through aaye hain. Main hamari marketplace partnerships team se hoon. Hum aapke jaise behtareen sellers ko apne platform par welcome karne ke liye excited hain. Agar aapko apne products list karne ya partnerships ke baare mein kuch bhi pochna ho, toh hum aapki poori madad karenge. Aap is email ka reply kar sakte hain taaki hum aage ki baat shuru kar sakein.",
+      "followup_d3": "Hello! Bas check kar raha tha ki kya aapne hamara pehla message dekha. Jab bhi aap free ho, mujhe batayein taaki hum partnership ke baare mein aage baat kar sakein.",
+      "followup_d7": "Hi! Main phir se connect kar raha hoon kyunki hum aapke sath judne ke liye bahut interested hain. Agar koi sawaal ho toh zaroor batayein!"
+    },
+    "paid_search:en": {
+      "whatsapp": "Hi there! I noticed you recently found us through a search online. We are excited to connect with new sellers on our marketplace. I would love to chat about how we can support your business growth. Are you open to a quick introductory conversation today?",
+      "email_subject": "Connecting with our newest marketplace partner",
+      "email_body": "Hello, I am reaching out from the marketplace partnerships team because we noticed you recently found us via a search engine. We love welcoming new sellers who discover our platform this way. Our community is growing rapidly, and we provide dedicated support to help you showcase your catalog effectively to interested buyers. I would love to learn more about your offerings and discuss how we can work together successfully. Please reply to this message so we can schedule a convenient time to talk.",
+      "followup_d3": "Hi again! Just following up on my previous message regarding your recent search discovery of our marketplace. Would you be available for a brief chat this week to explore partnership possibilities?",
+      "followup_d7": "Hello! I wanted to check in one last time about partnering on our marketplace, following your recent arrival through an online search. Let me know if you would like to connect soon."
+    },
+    "paid_search:hi": {
+      "whatsapp": "Hey! Aapne humein internet search ke zariye recently dhundha tha, aur mujhe aapke products humare marketplace par bahut pasand aaye. Hum chahte hain ki aap humare sath partnership karein. Kya hum is baare mein baat kar sakte hain? Reply karke batayein.",
+      "email_subject": "Aapke business ke liye ek exciting marketplace opportunity",
+      "email_body": "Hello! Aap humein recently internet search ke through mile the, aur tab se hum aapke brand ko dekh rahe hain. Humari team aap jaise behtareen sellers ko apne marketplace par welcome karna chahti hai, taaki aapka business aur zyada grow ho sake. Yahan hum aapke sath milkar naye customers tak pahunchne mein madad kar sakte hain. Please reply karein taaki hum aage ki baat kar sakein.",
+      "followup_d3": "Hi! Bas check kar raha tha ki kya aapne mera pichhla message dekha. Internet search ke through hum tak pahunchne ke baad, kya aap humare sath judne ke liye taiyar hain?",
+      "followup_d7": "Hello! Humare marketplace par aapke products ke liye ek bahut achhamauka hai. Jab aapne humein recently search kiya tha, tabhi hum samajh gaye the ki yeh partnership kitni shandar rahegi. Bataiye, kab shuru karein?"
+    },
+    "social:en": {
+      "whatsapp": "Hello! We saw you recently via social and love your work. We would be thrilled to explore a marketplace partnership with you. Are you open to discussing how we can showcase your brand? Reply here to connect with our team.",
+      "email_subject": "Partnership opportunity with our marketplace",
+      "email_body": "Hello, We recently discovered your brand through social and were very impressed by what you offer. Our team focuses on building valuable marketplace partnerships with talented creators like you. We would love to share how our platform can help you reach a wider audience and support your continued growth. Please reply to this message so we can schedule a convenient time to chat about working together.",
+      "followup_d3": "Hi again! Just circling back to see if you had a chance to look at our previous message about joining our marketplace. We would love to hear your thoughts. Let us know if you have any questions!",
+      "followup_d7": "Hello! We are still very keen on partnering with you after seeing your work via social. Whenever you have a moment, drop us a reply so we can discuss the next steps."
+    },
+    "social:hi": {
+      "whatsapp": "Hey! Maine aapko social par dekha aur aapka kaam mujhe bahut pasand aaya. Hamare marketplace par aapke jaise sellers ke liye ek shandar jagah hai. Kya hum isko aage badhane ke liye baat kar sakte hain? Reply karke batayein.",
+      "email_subject": "Aapke liye marketplace partnerships par ek behtareen mauka",
+      "email_body": "Namaste! Maine aapko recently social par dekha tha aur aapke products dekh kar mujhe laga ki aapka brand hamare marketplace ke liye bilkul sahi rahega. Hum sellers ko ek accha platform dete hain jahan aap apne business ko aur aage badha sakte hain. Main chahta hoon ki hum is baare mein thodi baat karein ki hum milkar kaise aage badh sakte hain. Aapka isme kya vichar hai? Mujhe batane ki kripa karein.",
+      "followup_d3": "Hi! Bas check kar raha tha ki aapne mera pichhla message dekha ya nahi. Social par aapka kaam sach mein bahut accha laga tha. Bataiye, kya hum thodi der baat kar sakte hain?",
+      "followup_d7": "Hello! Main bas ek baar fir se connect karna chahta tha. Social ke zariye aapke brand se judne ka yeh mauka humare liye bahut khaas ho sakta hai. Jab aapko samay mile, mujhe zaroor bataiyega."
+    },
+    "unknown:en": {
+      "whatsapp": "Hello! We noticed you recently connected with our marketplace platform. We are thrilled to welcome new sellers who are looking to expand their reach and grow their business with us. Are you ready to take the next step and list your products today?",
+      "email_subject": "Grow your business with our marketplace partnership",
+      "email_body": "Hello there! We are excited to connect with you following your recent visit to our platform. Our marketplace partnerships team is dedicated to helping wonderful sellers like you showcase your offerings to a broader audience. We provide a seamless environment for you to share your products and connect with interested buyers. We would love to discuss how we can support your business journey. Please reply to this message so we can get started together.",
+      "followup_d3": "Hi again! Just following up on your recent visit to our marketplace. We would love to help you get your products listed and start your journey with us. Let us know if you have any questions today!",
+      "followup_d7": "Hello! Checking in one last time regarding your recent arrival on our platform. Our team is ready whenever you are to help you start selling. Reply to this message to begin your journey with us!"
+    },
+    "unknown:hi": {
+      "whatsapp": "Hey! Dekha aapko hamare unknown channel par recently. Bahut khushi hui aapke baare mein jaan kar. Aapka kaam kaafi accha laga aur hum chahte hain ki aap hamare marketplace par as a seller juden. Kya aapko thoda time mil sakta hai baat karne ke liye? Reply kijiye!",
+      "email_subject": "Partnership opportunity with our marketplace",
+      "email_body": "Hello! We recently came across your profile via the unknown channel. Your work looks really interesting, and we would love to explore a potential partnership with you on our marketplace. Joining us as a seller can help you reach a wider audience smoothly. Whenever you are free, do let us know if you would be open to a quick chat about how we can grow together. We look forward to hearing from you soon!",
+      "followup_d3": "Hi again! Just following up on my previous message. Let me know if you would like to connect and discuss the marketplace partnership.",
+      "followup_d7": "Hello! Checking in one last time regarding our marketplace. Would love to have you onboard as a seller whenever you are ready."
+    },
+    "direct_traffic:en": {
+      "whatsapp": "Hi there! I noticed you recently visited our marketplace directly. We would love to chat about bringing your wonderful products on board. Are you available for a quick introductory call this week to explore partnering together?",
+      "email_subject": "Exploring a partnership with our marketplace",
+      "email_body": "Hello, I am reaching out from the marketplace partnerships team because you recently arrived at our platform through direct traffic. We love what you offer and would be thrilled to discuss how we can help showcase your brand to a wider audience. When you have a moment, let us know if you would like to connect and learn more about collaborating with us. We look forward to hearing from you soon!",
+      "followup_d3": "Hi again! Just bubbling this up in case it slipped your radar. We would love to chat about welcoming you to our marketplace. Let me know if you have time to connect!",
+      "followup_d7": "Hello! I wanted to circle back one last time regarding a potential partnership. We are always excited to connect with new direct visitors. Let me know if you are open to a brief chat!"
+    },
+    "direct_traffic:hi": {
+      "whatsapp": "Hi! Maine aapko direct traffic ke through humari site par aate hue dekha, aur socha ki kyun na hum partnership par baat karein. Aapka kaam kaafi accha laga. Kya hum is baare mein thodi der baat kar sakte hain?",
+      "email_subject": "Partnership ke liye ek behtareen mauka",
+      "email_body": "Hello! Humne recently notice kiya ki aap humari site par direct traffic ke zariye aaye the. Aapke kaam ko dekh kar humein laga ki aap humare marketplace par ek bohot acche seller ban sakte hain. Hum chahte hain ki hum aapas mein mil kar kuch naya karein aur aapke business ko ek naye safar par le jayein. Reply kijiye taaki hum aage ki baat kar sakein.",
+      "followup_d3": "Hi! Bas check kar raha tha ki kya aapne mere pichle message par dhyan diya? Direct traffic se aane ke baad se hum aapke saath judne ke liye kaafi excited hain.",
+      "followup_d7": "Hello ji! Kya hum partnership ke is naye safar ke liye kuch waqt nikal sakte hain? Aapke direct traffic se aane ke baad se hume aapka wait hai."
+    },
+    "email:en": {
+      "whatsapp": "Hello! I saw your recent email arrive on our partnership landing page and I was instantly drawn to your unique catalog. We would love to feature your brand on our marketplace. Could we chat about partnering together? Reply to let me know.",
+      "email_subject": "Partnership opportunity for your brand",
+      "email_body": "Hello, your brand recently came to our attention through an email inquiry on our partnerships landing page. I have been admiring your collection and believe your products would be a wonderful fit for our growing marketplace. We partner with select brands to help them reach new shoppers seamlessly. I would love to connect and discuss how we can showcase your items on our platform. Please reply to this message to start the conversation.",
+      "followup_d3": "Hi again! Just following up on my recent email regarding a marketplace partnership. Your brand would be a fantastic addition. Are you open to discussing this further?",
+      "followup_d7": "Hello, I wanted to circle back briefly regarding our recent email about bringing your brand onto our marketplace. Let me know if you would like to connect this week!"
+    },
+    "email:hi": {
+      "whatsapp": "Namaste! Aapka email humein recently mila tha jab aapne hamare platform par contact kiya. Hum marketplace partnerships team se hain aur aapke jaise sellers ke sath kaam karne ke liye bahut excited hain. Kya aap aage ki baat karne ke liye free hain?",
+      "email_subject": "Aapke business ke sath marketplace partnership ke baare mein",
+      "email_body": "Namaste! Aapka message humein recently email ke zariye mila tha, aur humein aapki profile dekh kar bahut khushi hui. Humari marketplace partnerships team aapke business ko hamare platform par welcome karne ke liye taiyar hai. Hum aapse judna chahte hain taaki hum dekh sakein ki hum sath milkar kaise aage badh sakte hain. Kripya humein batayein ki aap kab baat karna chahenge.",
+      "followup_d3": "Namaste! Bas check kar rahe the ki kya aapko hamara pehla message mila? Jab bhi aap free ho, humein zaroor batayein.",
+      "followup_d7": "Hello ji! Hum aapse connect karna chahte the kyunki aapka email humein recently mila tha. Bataiye, kya hum aaj thodi der baat kar sakte hain?"
+    },
+    "referral:en": {
+      "whatsapp": "Hello! I noticed you came in via a personal referral recently. I would love to connect and chat about how we can partner together on our marketplace. Are you open to a quick chat this week?",
+      "email_subject": "Connecting regarding our marketplace",
+      "email_body": "Hello, I hope you are having a wonderful week. Since you came in via a personal referral recently, I wanted to personally reach out and introduce myself. Our team has been looking closely at your work, and we see some fantastic potential for a partnership on our marketplace. We would love to learn more about your goals and discuss how we can support your growth moving forward. Please let me know if you would be open to a conversation soon.",
+      "followup_d3": "Hi again! Just bubbling this up since you came in via a referral recently. Would you be open to connecting this week?",
+      "followup_d7": "Hello! Checking in one last time regarding the referral that brought you to us recently. Let me know if you would like to chat!"
+    },
+    "referral:hi": {
+      "whatsapp": "Namaste! Aapka reference humein mila tha aur humne aapse pehli baar recently contact kiya tha. Aapka landing page kaunsa tha yeh toh nahi pata, par hum aapse judna chahte hain apne marketplace par. Bataiye, kya hum ek short call rakh sakte hain?",
+      "email_subject": "Marketplace partnership par choti si baat-cheet",
+      "email_body": "Namaste! Humare paas aapka reference aaya tha, aur humne aapse recently pehli baar contact kiya tha. Halaanki humein yeh nahi pata ki aapka kaunsa landing page use hua, par hum aapko apne marketplace par dekhna chahte hain ek naye seller ke roop mein. Humara platform aapke business ko aage badhane mein madad kar sakta hai bina kisi complex process ke. Agar aap interested hain, toh bas reply kijiye aur hum baat karte hain.",
+      "followup_d3": "Namaste! Kya aapne mera pehla message dekha? Reference ke zariye aapka pata chala tha. Bataiye kab baat karni hai?",
+      "followup_d7": "Hello! Bas ek quick check karne ke liye message kiya. Reference se connect karne ke baad se abhi tak baat nahi ho paayi. Jab bhi time mile, bataiye!"
+    },
+    "other:en": {
+      "whatsapp": "Hello! We noticed you came in via other recently and we would love to feature your products on our marketplace. Our team is here to support your growth every step of the way. Reply to this message to connect with our partnerships team today!",
+      "email_subject": "Exciting partnership opportunity for your brand",
+      "email_body": "Hello, we noticed you came in via other recently and we are thrilled by the prospect of welcoming you to our marketplace. Our platform is designed to showcase unique sellers like you to a wider audience, providing all the tools you need for a seamless journey. We take pride in building supportive, collaborative partnerships that help your business thrive. Let us know if you are open to discussing this opportunity by replying to this email.",
+      "followup_d3": "Hi again! Just following up on our previous note about joining our marketplace after you came in via other recently. Let us know if you have any questions and we will be happy to chat!",
+      "followup_d7": "Hello! Checking in one last time regarding our marketplace partnership. Since you came in via other recently, we wanted to ensure you had all the details needed. Just reply here whenever you are ready to explore this!"
+    },
+    "other:hi": {
+      "whatsapp": "Hello! Dekha ki aap hamare platform par dusre zariye se aaye ho. Main marketplace partnerships team se hoon. Aapke business ke liye hamari partnership ekdum shandaar rahegi. Kya hum ispe baat kar sakte hain? Reply kijiye!",
+      "email_subject": "Aapke business ke liye partnership ka mauka",
+      "email_body": "Namaste! Hamne dekha ki aap hamari site par dusre zariye se aaye the, aur hum aapse judne ke liye bahut utsuk hain. Hamari marketplace partnerships team aap jaise sellers ke sath kaam karna chahti hai jisse aapko naye mauke mil sakein. Bina kisi jhanjhat ke, aaiye milkar ek nayi shuruwat karein. Humein reply karke batayein ki kab baat karni hai.",
+      "followup_d3": "Hi! Kya aapne mera pehla message dekha? Dusre zariye se aane ke baad se hum aapke sath judne ka intezaar kar rahe hain. Bataiye kab baat karein?",
+      "followup_d7": "Hello ji! Ek chota sa follow-up. Jab bhi aapko waqt mile, hamari partnership par choti si charcha kar sakte hain. Bas ek reply bhejiye!"
+    },
+    "display:en": {
+      "whatsapp": "Hi there! We noticed you recently came in via our display, and we are thrilled to connect. Our marketplace partnerships team would love to help you showcase your catalog to our growing audience. Click below to reply and let us know your thoughts!",
+      "email_subject": "Connecting with our marketplace team",
+      "email_body": "Hello, we recently saw that you came in via our display, and we wanted to reach out from the marketplace partnerships team. We work closely with sellers to help them reach more customers and expand their brand presence on our platform. We would love to learn more about your business and discuss how a partnership could benefit you. Please let us know if you are open to a brief chat to explore this opportunity.",
+      "followup_d3": "Hi! Just following up on our previous note about your arrival via our display. We would love to connect whenever you have a moment. Click below to chat!",
+      "followup_d7": "Hello again! Since you recently came in via our display, our partnership team is still keen to connect and discuss potential opportunities. Click below to reply whenever you are ready!"
+    },
+    "display:hi": {
+      "whatsapp": "Hi! Aapne hamare display ad ko dekh kar humse jude the. Hum aapke products ko apne marketplace par lana chahte hain taki zyada se zyada log aapko jaan sakein. Kya aap yeh discuss karna chahenge? Reply kijiye!",
+      "email_subject": "Aapka display par aana aur hamari partnership",
+      "email_body": "Hello! Aapne recently hamare display ad ko dekh kar humse contact kiya tha, aur hum aapke unique business ko lekar bahut excited hain. Hum chahte hain ki aap hamare marketplace par aakar apne products display karein aur naye customers tak pahunchein. Hamari team aapko poora support degi is journey mein. Kya aap thoda samay nikal kar is baare mein baat karna chahenge? Hamein reply karke zaroor batayein.",
+      "followup_d3": "Hi again! Aapne jo display ke zariye humse contact kiya tha, usi silsile mein message kar raha hoon. Kya aap ready hain aage ki baat karne ke liye? Reply zaroor karein.",
+      "followup_d7": "Hello! Bas check kar raha tha ki kya aapne display ad se jude is proposal ke baare mein socha? Jab bhi aap comfortable hon, mujhe batayein taaki hum aage badh sakein."
+    },
+    "other_publicities:en": {
+      "whatsapp": "Hello! We noticed you recently came in via our publicities and we are excited to connect about marketplace partnerships. Our team helps amazing sellers grow their reach effortlessly. Would you be open to a quick chat this week to explore collaboration?",
+      "email_subject": "Exploring a partnership with our marketplace",
+      "email_body": "Hello, We saw that you recently came in via our publicities and wanted to reach out directly. Our team focuses on building strong marketplace partnerships with quality sellers like you. We provide a dedicated platform to showcase your offerings to a broader audience without complicated hurdles. We would love to learn more about your goals and discuss how we can support your growth. Please reply to let us know if you are available for a brief conversation.",
+      "followup_d3": "Hi again! Following up on our recent note regarding your arrival via our publicities. Are you free for a brief chat this week?",
+      "followup_d7": "Hello! Just checking back in since you recently came in via our publicities. Let us know if you would like to connect soon."
+    },
+    "other_publicities:hi": {
+      "whatsapp": "Hello! Maine aapko hamari publicities ke through dekha aur socha aapke products hamare marketplace par kitne amazing lagenge. Aapka kaam dekh kar bohot khushi hui. Kya aap hamare saath partnership ke baare mein baat karna chahenge? Bas mujhe ek 'Hi' bhejiye taaki hum aage baat shuru kar sakein.",
+      "email_subject": "Aapke products ke liye ek behtareen mauka",
+      "email_body": "Namaste! Maine aapko recently hamari publicities ke zariye dekha aur aapke unique products ne hamara dhyan khinch liya. Hum aapko apne marketplace par ek naye partner ke roop mein dekhna chahte hain, jahan aap apne business ko aur aage badha sakte hain. Humare paas ek shandar platform hai jo aapko naye customers se connect karega. Kripya is email ka reply karein taaki hum partnership ke baare mein aur charcha kar sakein.",
+      "followup_d3": "Hello ji! Kya aapne mera pehla message dekha? Hamari publicities ke through aapko dekhne ke baad, hum aapke saath judne ke liye kaafi excited hain. Bataiye, kab baat karein?",
+      "followup_d7": "Namaste! Bas ek chhota sa follow-up. Publicities mein aapka kaam dekhne ke baad, hume yakeen hai ki hamari partnership aapke liye bohot acchi rahegi. Jab bhi aap free ho, mujhe batayein."
+    },
+    "default": {
+      "whatsapp": "Hello! We noticed you recently found our platform through your online search. We are excited to connect with sellers like you and explore a partnership. Reply to this message to start the conversation today!",
+      "email_subject": "Exploring a partnership with our marketplace",
+      "email_body": "Hello, we noticed you recently found our marketplace via an online search. We are always looking to connect with fantastic new sellers to see how we can help you reach a wider audience. Our team would love to learn more about your offerings and discuss how a partnership could support your business goals. Please let us know when you would be available for a brief introductory chat.",
+      "followup_d3": "Hi again! Just following up on our previous message about partnering on our marketplace, following your recent online search. Let us know if you would like to connect.",
+      "followup_d7": "Hello, checking in one last time regarding a potential seller partnership following your recent online search. Reach out whenever you are ready to chat!"
+    }
   }
- }
 }

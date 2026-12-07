@@ -1,6 +1,6 @@
 # Eval report
 
-_Generated 2026-12-05T17:29:09.870Z · AI mode: **mock**_
+_Generated 2026-12-07T15:50:39.517Z · AI mode: **live**_
 
 | Suite | Metric | Value | Target | Pass |
 |---|---|---|---|---|
@@ -13,10 +13,11 @@ _Generated 2026-12-05T17:29:09.870Z · AI mode: **mock**_
 | review sentiment | Sentiment agrees with star rating | 84.4% | ≥ 80% | ✅ |
 | routing | Routing: observed activation, recommended rep vs others | -4.8 pts | ≥ 0 pts | ❌ below target |
 | routing | Routing uplift, model-based estimate (not validated) | 13.48 pts | – | – |
-| outreach quality | Drafts using only that lead’s facts | 100% | ≥ 100% | ✅ |
+| outreach quality | Drafts using only that lead’s facts | 97% | ≥ 100% | ❌ below target |
+| outreach quality | LLM judge: personalisation, clarity, CTA (avg of 5) | 3.23/5 | ≥ 4/5 | ❌ below target |
 | data | Data integrity checks passing | 100% | ≥ 100% | ✅ |
 
-> LLM-judge scores are not measured in mock mode (needs `AI_MODE=live`). Hand-check: fill in `evals/HANDCHECK.md`.
+
 
 ## Notes
 - **Lead → won: ranking accuracy (AUC)** – Held-out last 30% of leads by first-contact date (n=2400). Uses ONLY fields known at MQL time (origin, landing page, weekday, month): closed-deal fields are excluded to avoid leakage. Random = 50%.
@@ -28,5 +29,6 @@ _Generated 2026-12-05T17:29:09.870Z · AI mode: **mock**_
 - **Sentiment agrees with star rating** – cardiffnlp/twitter-xlm-roberta-base-sentiment, zero-shot, on 1534 reviews rated 1–2 (negative) or 4–5 (positive); neutral predictions count as non-negative. Real Portuguese text; stars are a noisy label.
 - **Routing: observed activation, recommended rep vs others** – On 225 later deals, those that happened to be assigned to the rep we would have recommended activated at 40% (n=15) vs 45% otherwise (n=210). Tiny sample and not randomised, so this neither proves nor disproves routing: it simply does NOT support the uplift estimate yet.
 - **Routing uplift, model-based estimate (not validated)** – Counterfactual: smoothed rep rates fitted on earlier deals (95% bootstrap CI 12.24 to 14.71). The estimate picks the best of several noisy rep rates, so it is optimistic by construction, and it was never checked against outcomes. Counterfactual estimate. Rates are fitted on earlier deals and applied to later ones; assumes rep skill transfers and ignores that reps were not randomly assigned. The observed split is confounded.
-- **Drafts using only that lead’s facts** – 30 drafts (3 per origin, 5 messages each) checked: no discounts, earnings, numbers or deadlines, and no phrase from another lead's origin. mode=mock (recorded fixtures, so this tests the fixtures and the checker, not live Gemini)
+- **Drafts using only that lead’s facts** – 30 drafts (3 per origin, 5 messages each) checked: no discounts, earnings, numbers or deadlines, and no phrase from another lead's origin. mode=live failed=other:promise
+- **LLM judge: personalisation, clarity, CTA (avg of 5)** – 30 drafts judged by the smart model. Pair with the hand-check in evals/HANDCHECK.md.
 - **Data integrity checks passing** – 8000 leads; scores in 0–1, every deal has a lead, every partner a deal, every stage valid. Violations: 0.

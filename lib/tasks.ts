@@ -76,7 +76,7 @@ export function partnerFacts(p: PartnerFacts): string[] {
 export function outreachPrompt(l: LeadFacts, lang: Lang): string {
   return `You write outreach for a marketplace partnerships team signing new sellers.
 Write in ${LANG_NAME[lang]}. Facts you may use (do NOT invent any others): ${leadFacts(l).join('; ')}.
-Rules: no discounts, fees, earnings or revenue promises; no deadlines; do not mention scores or AI; no other lead's data; do not include a booking link (it is added automatically). Be warm and specific to how they found us.`;
+Rules: no discounts, fees, earnings or revenue promises; no deadlines; never quote dates, years or any numbers (say "recently" instead of a date); do not mention scores or AI; no other lead's data; mention only the channel in the facts and never name or hint at any other channel (search, organic, ads, social, email, referral); do not include a booking link (it is added automatically). Be warm and specific to how they found us.`;
 }
 export function coachPrompt(p: PartnerFacts, lang: Lang): string {
   return `You coach new marketplace sellers who have not made their first sale. Write in ${LANG_NAME[lang]}.

@@ -1,245 +1,245 @@
 {
- "task": "coach",
- "responses": {
-  "late delivery:en": {
-   "day3": {
-    "focus": "Catalogue check",
-    "message": "Hi! Buyers have mentioned slow dispatch. Packing within 24 hours of an order usually helps. Want a quick call to review your catalogue?"
-   },
-   "day7": {
-    "focus": "Pricing and first order",
-    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
-   },
-   "day14": {
-    "focus": "Training call",
-    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
-   },
-   "escalate_to_sr": true,
-   "escalation_reason": "Partner has no recent orders and buyers mention slow dispatch."
-  },
-  "late delivery:hi": {
-   "day3": {
-    "focus": "Catalogue check",
-    "message": "Namaste! Dispatch time kam karein: order aate hi pack karein. Ek chhoti call mein catalogue dekh lein?"
-   },
-   "day7": {
-    "focus": "Pricing",
-    "message": "Pricing check ho gayi? Training call mein hum similar sellers se compare kar sakte hain."
-   },
-   "day14": {
-    "focus": "Training call",
-    "message": "Do hafte ho gaye. Training call book karein taaki pehla order jaldi aaye."
-   },
-   "escalate_to_sr": true,
-   "escalation_reason": "No recent orders; buyers mention slow dispatch."
-  },
-  "wrong or missing item:en": {
-   "day3": {
-    "focus": "Catalogue check",
-    "message": "Hi! Buyers have mentioned wrong or missing items. A quick listing and stock check can prevent this. Want a quick call to review your catalogue?"
-   },
-   "day7": {
-    "focus": "Pricing and first order",
-    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
-   },
-   "day14": {
-    "focus": "Training call",
-    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
-   },
-   "escalate_to_sr": true,
-   "escalation_reason": "Partner has no recent orders and buyers received wrong or incomplete items."
-  },
-  "wrong or missing item:hi": {
-   "day3": {
-    "focus": "Catalogue check",
-    "message": "Namaste! Listing aur stock check karein. Ek chhoti call mein catalogue dekh lein?"
-   },
-   "day7": {
-    "focus": "Pricing",
-    "message": "Pricing check ho gayi? Training call mein hum similar sellers se compare kar sakte hain."
-   },
-   "day14": {
-    "focus": "Training call",
-    "message": "Do hafte ho gaye. Training call book karein taaki pehla order jaldi aaye."
-   },
-   "escalate_to_sr": true,
-   "escalation_reason": "No recent orders; buyers received wrong or incomplete items."
-  },
-  "damaged or defective:en": {
-   "day3": {
-    "focus": "Catalogue check",
-    "message": "Hi! Buyers have mentioned damaged items. Stronger packaging is an easy fix we can help with. Want a quick call to review your catalogue?"
-   },
-   "day7": {
-    "focus": "Pricing and first order",
-    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
-   },
-   "day14": {
-    "focus": "Training call",
-    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
-   },
-   "escalate_to_sr": true,
-   "escalation_reason": "Partner has no recent orders and buyers report damaged goods."
-  },
-  "damaged or defective:hi": {
-   "day3": {
-    "focus": "Catalogue check",
-    "message": "Namaste! Packaging sudharein. Ek chhoti call mein catalogue dekh lein?"
-   },
-   "day7": {
-    "focus": "Pricing",
-    "message": "Pricing check ho gayi? Training call mein hum similar sellers se compare kar sakte hain."
-   },
-   "day14": {
-    "focus": "Training call",
-    "message": "Do hafte ho gaye. Training call book karein taaki pehla order jaldi aaye."
-   },
-   "escalate_to_sr": true,
-   "escalation_reason": "No recent orders; buyers report damaged goods."
-  },
-  "great packaging / quality:en": {
-   "day3": {
-    "focus": "Catalogue check",
-    "message": "Hi! Buyers like your packaging and quality. Let's make that visible in your listings. Want a quick call to review your catalogue?"
-   },
-   "day7": {
-    "focus": "Pricing and first order",
-    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
-   },
-   "day14": {
-    "focus": "Training call",
-    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
-   },
-   "escalate_to_sr": false,
-   "escalation_reason": "Partner has no recent orders and buyers praise your packaging."
-  },
-  "great packaging / quality:hi": {
-   "day3": {
-    "focus": "Catalogue check",
-    "message": "Namaste! Isi quality ko highlight karein. Ek chhoti call mein catalogue dekh lein?"
-   },
-   "day7": {
-    "focus": "Pricing",
-    "message": "Pricing check ho gayi? Training call mein hum similar sellers se compare kar sakte hain."
-   },
-   "day14": {
-    "focus": "Training call",
-    "message": "Do hafte ho gaye. Training call book karein taaki pehla order jaldi aaye."
-   },
-   "escalate_to_sr": true,
-   "escalation_reason": "No recent orders; buyers praise your packaging."
-  },
-  "fast and as described:en": {
-   "day3": {
-    "focus": "Catalogue check",
-    "message": "Hi! Buyers like fast delivery. Adding more products is the next step to grow. Want a quick call to review your catalogue?"
-   },
-   "day7": {
-    "focus": "Pricing and first order",
-    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
-   },
-   "day14": {
-    "focus": "Training call",
-    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
-   },
-   "escalate_to_sr": false,
-   "escalation_reason": "Partner has no recent orders and buyers praise fast delivery."
-  },
-  "fast and as described:hi": {
-   "day3": {
-    "focus": "Catalogue check",
-    "message": "Namaste! Listings badhayein. Ek chhoti call mein catalogue dekh lein?"
-   },
-   "day7": {
-    "focus": "Pricing",
-    "message": "Pricing check ho gayi? Training call mein hum similar sellers se compare kar sakte hain."
-   },
-   "day14": {
-    "focus": "Training call",
-    "message": "Do hafte ho gaye. Training call book karein taaki pehla order jaldi aaye."
-   },
-   "escalate_to_sr": true,
-   "escalation_reason": "No recent orders; buyers praise fast delivery."
-  },
-  "seller never replied:en": {
-   "day3": {
-    "focus": "Catalogue check",
-    "message": "Hi! Buyers have struggled to reach sellers. Replying within a day helps trust. Want a quick call to review your catalogue?"
-   },
-   "day7": {
-    "focus": "Pricing and first order",
-    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
-   },
-   "day14": {
-    "focus": "Training call",
-    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
-   },
-   "escalate_to_sr": true,
-   "escalation_reason": "Partner has no recent orders and buyers struggled to reach you."
-  },
-  "seller never replied:hi": {
-   "day3": {
-    "focus": "Catalogue check",
-    "message": "Namaste! Messages ka jawab dein. Ek chhoti call mein catalogue dekh lein?"
-   },
-   "day7": {
-    "focus": "Pricing",
-    "message": "Pricing check ho gayi? Training call mein hum similar sellers se compare kar sakte hain."
-   },
-   "day14": {
-    "focus": "Training call",
-    "message": "Do hafte ho gaye. Training call book karein taaki pehla order jaldi aaye."
-   },
-   "escalate_to_sr": true,
-   "escalation_reason": "No recent orders; buyers struggled to reach you."
-  },
-  "none:en": {
-   "day3": {
-    "focus": "Catalogue check",
-    "message": "Hi! Let's get your catalogue and pricing ready for the first order. Want a quick call to review your catalogue?"
-   },
-   "day7": {
-    "focus": "Pricing and first order",
-    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
-   },
-   "day14": {
-    "focus": "Training call",
-    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
-   },
-   "escalate_to_sr": true,
-   "escalation_reason": "Partner has no recent orders and no buyer feedback yet."
-  },
-  "none:hi": {
-   "day3": {
-    "focus": "Catalogue check",
-    "message": "Namaste! Catalogue aur pricing check karein. Ek chhoti call mein catalogue dekh lein?"
-   },
-   "day7": {
-    "focus": "Pricing",
-    "message": "Pricing check ho gayi? Training call mein hum similar sellers se compare kar sakte hain."
-   },
-   "day14": {
-    "focus": "Training call",
-    "message": "Do hafte ho gaye. Training call book karein taaki pehla order jaldi aaye."
-   },
-   "escalate_to_sr": true,
-   "escalation_reason": "No recent orders; no buyer feedback yet."
-  },
-  "default": {
-   "day3": {
-    "focus": "Catalogue check",
-    "message": "Hi! Let's get your catalogue and pricing ready for the first order. Want a quick call to review your catalogue?"
-   },
-   "day7": {
-    "focus": "Pricing and first order",
-    "message": "Checking in: have you had a chance to review pricing? We can compare against similar sellers on a short training call."
-   },
-   "day14": {
-    "focus": "Training call",
-    "message": "It's been two weeks. Let's book a training call so your first order isn't far away."
-   },
-   "escalate_to_sr": true,
-   "escalation_reason": "Partner has no recent orders and no buyer feedback yet."
+  "task": "coach",
+  "responses": {
+    "late delivery:en": {
+      "day3": {
+        "focus": "Catalogue fixes and shipping review",
+        "message": "Hi! We noticed you are still working on your first sale for your home decor items. To help build buyer trust, let us review your listings and ensure smooth shipping times since buyers sometimes mention late delivery. Check out our catalogue tips today!"
+      },
+      "day7": {
+        "focus": "Pricing check and training call",
+        "message": "Hello! It has been a week since your onboarding. Let us do a quick pricing check on your home decor profile. Join our training call this week to learn how top sellers secure their first order and manage delivery expectations effectively."
+      },
+      "day14": {
+        "focus": "Performance review and senior escalation",
+        "message": "Hi, checking in at day 14. Since your store has 0 orders so far, we are connecting you with a senior specialist to review your profile visibility and help you unlock your first sale. Stay tuned for their call!"
+      },
+      "escalate_to_sr": true,
+      "escalation_reason": "Seller signed 21 days ago with zero orders so far, making them dormant and at risk, requiring senior intervention."
+    },
+    "late delivery:hi": {
+      "day3": {
+        "focus": "Catalogue fixes and late delivery feedback",
+        "message": "Hey! Home decor catalogue check karte hain. Buyers ka kehna hai delivery late ho jaati hai, toh dispatch time aur stock update zaroor check karein taaki orders miss na ho."
+      },
+      "day7": {
+        "focus": "Pricing check and training call",
+        "message": "Hello dost! 7 din ho gaye hain. Apne home decor items ki pricing competitors ke saath compare karein. Agar koi confusion hai toh hamari training call join karein."
+      },
+      "day14": {
+        "focus": "Final review and support",
+        "message": "Hi! 14 din complete ho gaye hain 0 orders ke sath. Aaiye milkar dekhte hain ki profile mein kya behtar kar sakte hain taaki aapko pehla order jaldi mile."
+      },
+      "escalate_to_sr": true,
+      "escalation_reason": "Seller has completed 14 days without any orders and is considered at risk, requiring senior intervention."
+    },
+    "wrong or missing item:en": {
+      "day3": {
+        "focus": "Catalogue fixes and feedback review",
+        "message": "Hi! Checking in on your home decor profile. Since a few buyers mentioned wrong or missing items, let us review your catalogue details and packing steps together to ensure every listing is accurate."
+      },
+      "day7": {
+        "focus": "Pricing check",
+        "message": "Hello! Let us take a look at your pricing strategy this week to ensure your home decor items remain competitive for online shoppers browsing your category."
+      },
+      "day14": {
+        "focus": "Training call",
+        "message": "Hi there. You signed up two weeks ago and are still working toward your first order. Let us schedule a quick training call to optimize your profile and get you moving forward."
+      },
+      "escalate_to_sr": true,
+      "escalation_reason": "Seller signed 21 days ago with zero orders so far, making them dormant and at risk."
+    },
+    "wrong or missing item:hi": {
+      "day3": {
+        "focus": "Catalogue fixes and buyer feedback",
+        "message": "Hey! Aapka home decor catalogue live hai. Buyers ne pehle wrong ya missing items ki baat ki hai, toh please apne listings aur product details ko ek baar check kar lijiye taaki sab clear rahe."
+      },
+      "day7": {
+        "focus": "Pricing check",
+        "message": "Hello dost! 7 din ho gaye hain. Apne home decor items ke prices ko market ke hisaab se ek baar firse verify kar lijiye taaki aapko pehla order jaldi mil sake."
+      },
+      "day14": {
+        "focus": "Training call",
+        "message": "Hi! 2 days baaki hain aapke 21 din ke cycle me. Aaiye ek quick training call join karte hain aur dekhte hain ki home decor sales ko kaise badhana hai."
+      },
+      "escalate_to_sr": true,
+      "escalation_reason": "Seller signed 21 days ago with 0 orders so far and is currently dormant/at risk."
+    },
+    "damaged or defective:en": {
+      "day3": {
+        "focus": "Catalogue fixes and feedback review",
+        "message": "Hi! We noticed you haven't received your first order yet. Since buyers sometimes mention items arriving damaged, let's review your packaging and product images to ensure your home decor looks pristine. Check your catalogue details today!"
+      },
+      "day7": {
+        "focus": "Pricing check and profile review",
+        "message": "Hello! One week in, let's check your pricing strategy against competitors in the profile cat category. Competitive pricing helps attract those crucial first buyers while maintaining quality."
+      },
+      "day14": {
+        "focus": "Training call",
+        "message": "Hi there! It has been two weeks without an order. Let's get you set up for success with a quick training call to refine your home decor listings and address any quality concerns."
+      },
+      "escalate_to_sr": true,
+      "escalation_reason": "Seller is dormant with zero orders after 21 days and requires senior intervention."
+    },
+    "damaged or defective:hi": {
+      "day3": {
+        "focus": "Catalogue fix and checking product quality regarding damage issues",
+        "message": "Hello! Home decor store ke 3 din ho gaye hain. Buyers ka feedback hai ki kuch items damaged ya defective mil rahe hain. Apne catalogue aur packaging ko ek baar check kar lijiye taaki yeh problem solve ho sake."
+      },
+      "day7": {
+        "focus": "Pricing check and profile updates",
+        "message": "Hi! 7 din ho gaye hain. Apne home decor items ki pricing ko ek baar review kariye aur dekhiye ki competition ke hisaab se sahi hai ya nahi. Photos bhi clear rakhein."
+      },
+      "day14": {
+        "focus": "Training call and improving visibility",
+        "message": "Hello! 14 din complete ho gaye hain aur abhi tak pehla order nahi aaya hai. Humare ek training call ke liye connect karte hain taaki aapko samajh aaye ki home decor sales ko kaise badhana hai."
+      },
+      "escalate_to_sr": true,
+      "escalation_reason": "Seller signed 21 days ago with zero orders and ongoing issues regarding damaged or defective feedback, placing them in the dormant category."
+    },
+    "great packaging / quality:en": {
+      "day3": {
+        "focus": "Catalogue and Packaging Feedback",
+        "message": "Hi! Welcome to your home decor profile. Buyers love your great packaging and quality! Let us check your catalogue photos and descriptions today to make sure they stand out. Reach out if you need any help getting those first views."
+      },
+      "day7": {
+        "focus": "Pricing Check",
+        "message": "Hello! It has been a week since you joined. Let us review your pricing to ensure it is competitive for online home decor buyers. Keep highlighting your amazing quality and packaging in your listings to attract more attention."
+      },
+      "day14": {
+        "focus": "Training Call",
+        "message": "Hi there! Since it has been two weeks, let us schedule a training call to go over advanced tips for your home decor shop. We want to help you secure that first sale soon. Let us know when you are free!"
+      },
+      "escalate_to_sr": true,
+      "escalation_reason": "The seller signed 21 days ago and still has 0 orders, making them dormant and at risk, requiring senior manager intervention."
+    },
+    "great packaging / quality:hi": {
+      "day3": {
+        "focus": "Catalogue fixes and highlighting packaging feedback",
+        "message": "Hey! 3 din ho gaye hain signed-up hue. Aapke home decor catalogue ko thoda behtar banate hain. Buyers ne pehle bhi great packaging aur quality ki tareef ki hai, toh apne photos mein wohi highlight karein. Kuch help chahiye toh batayein!"
+      },
+      "day7": {
+        "focus": "Pricing check and training call",
+        "message": "Hello dost! Ek hafta ho gaya hai aur 0 orders hain. Ek baar apni pricing check kar lein ki market ke hisaab se competitive hai ya nahi. Humari training call join karein taaki hum seekh sakein ki pehla order kaise laayein."
+      },
+      "day14": {
+        "focus": "Final review and senior escalation",
+        "message": "Hi! 14 din ho gaye hain aur abhi tak pehla sale nahi aaya hai. Hum aapke account ko dobara review kar rahe hain. Buyers ki quality aur packaging wali feedback ko use karke naye changes try karte hain. Keep it up!"
+      },
+      "escalate_to_sr": true,
+      "escalation_reason": "Seller signed up 21 days ago and still has 0 orders, placing them in the Dormant/At risk category requiring senior intervention."
+    },
+    "fast and as described:en": {
+      "day3": {
+        "focus": "Catalogue fixes and feedback integration",
+        "message": "Hi! It has been 3 days since you joined as a home decor seller. Let us check your profile catalogue. Make sure your listings are clear. Buyers love items that are fast and as described, so let us keep that standard high!"
+      },
+      "day7": {
+        "focus": "Pricing check and training",
+        "message": "Hello! Day 7 update for your home decor store. Let us review your pricing strategy to ensure it is competitive. Also, do not forget to join our upcoming training call to learn how to secure your first order."
+      },
+      "day14": {
+        "focus": "Final review and support",
+        "message": "Hi there, it is Day 14. We want to help you get your first sale on your online medium profile cat. Let us do a quick catalogue review together and ensure everything looks great for potential buyers."
+      },
+      "escalate_to_sr": true,
+      "escalation_reason": "Seller is at risk with zero orders after 21 days since signing up."
+    },
+    "fast and as described:hi": {
+      "day3": {
+        "focus": "Catalogue fixes and buyer feedback",
+        "message": "Hey! Aapka home decor catalogue live hai. Buyers ko fast delivery aur exact description bohot pasand aati hai, isliye apne photos aur descriptions ko check kar lo taaki woh clear rahein. Koi doubt ho toh batana!"
+      },
+      "day7": {
+        "focus": "Pricing check and training call",
+        "message": "Hello dost! 7 din ho gaye hain aur 0 orders hain. Ek baar apni pricing competitors ke sath compare kar lo. Humari training call attend karo jisme aapko aur tips milengi ki pehla order kaise laayein."
+      },
+      "day14": {
+        "focus": "Final review and strategy",
+        "message": "Hi! 14 din complete ho chuke hain. Hum chahte hain ki aapki home decor shop jald se jald chale. Apni listing aur price ko ek baar phir se review kar lo. Team se connect karke next steps discuss karte hain."
+      },
+      "escalate_to_sr": true,
+      "escalation_reason": "Seller is dormant for 21 days with zero orders, classified as At risk."
+    },
+    "seller never replied:en": {
+      "day3": {
+        "focus": "Catalogue and responsiveness check",
+        "message": "Hi! We noticed you joined 21 days ago as a home decor seller. Customers have mentioned that replies were missed. Quick replies build trust! Let us review your profile cat and catalogue together today."
+      },
+      "day7": {
+        "focus": "Pricing check and buyer engagement",
+        "message": "Hello! It has been a little while since you signed up with 0 orders so far. Let us do a quick pricing check on your home decor items to ensure they match buyer expectations. Fast communication is key!"
+      },
+      "day14": {
+        "focus": "Training call and support",
+        "message": "Hi there! Let us schedule a quick training call to boost your profile cat visibility and fix any catalogue gaps. Remember to check messages promptly so buyers do not feel left waiting."
+      },
+      "escalate_to_sr": true,
+      "escalation_reason": "Seller is dormant with zero orders after 21 days and has negative buyer feedback regarding unreplied messages."
+    },
+    "seller never replied:hi": {
+      "day3": {
+        "focus": "Chat response time and profile setup",
+        "message": "Hey! Home decor category me 3 din ho gaye hain. Kuch buyers ne mention kiya ki unke messages ka reply nahi mila. Please chat par active rahiye aur apne catalogue ko check kijiye. Koi doubt ho toh batayein!"
+      },
+      "day7": {
+        "focus": "Pricing check and catalogue fixes",
+        "message": "Hello! 7 days ho gaye hain aur abhi tak pehla order nahi aaya. Apne home decor items ke prices competitors ke sath compare karein aur photos/descriptions update karein taaki buyers attract hon."
+      },
+      "day14": {
+        "focus": "Training call and support",
+        "message": "Hi! 14 days complete ho chuke hain. First sale lane ke liye hum ek training call set kar sakte hain jisme aapko home decor selling ke best tips milenge. Ready hain?"
+      },
+      "escalate_to_sr": true,
+      "escalation_reason": "Seller is dormant for 21 days with zero orders and buyer complaints regarding non-responsiveness, requiring Senior Representative intervention."
+    },
+    "none:en": {
+      "day3": {
+        "focus": "Catalogue fixes and profile completion",
+        "message": "Hi! It has been 3 days since you joined as a home decor seller. Let us check your profile catalogue to make sure your items are easily discoverable. Reply here if you need help updating your listings!"
+      },
+      "day7": {
+        "focus": "Pricing check and marketplace visibility",
+        "message": "Hello! Day 7 update for your home decor store. Have you reviewed your pricing against similar online listings yet? Competitive pricing helps attract your first buyers. Let us know how your views look."
+      },
+      "day14": {
+        "focus": "Training call and support",
+        "message": "Hi there, it is Day 14 for your home decor shop. Since you are still working toward your first order, let us jump on a quick training call to review your strategy together. Book your slot through your dashboard!"
+      },
+      "escalate_to_sr": true,
+      "escalation_reason": "The home decor seller signed 21 days ago and still has 0 orders, making them dormant and at risk, requiring senior intervention."
+    },
+    "none:hi": {
+      "day3": {
+        "focus": "Catalogue fixes",
+        "message": "Hi! Home decor ke liye aapka catalogue live hai. Ek baar photos aur titles check kar lo, clear images se buyers jaldi attract hote hain. Koi confusion ho toh batana!"
+      },
+      "day7": {
+        "focus": "Pricing check",
+        "message": "Hello ji! 7 din ho gaye hain aur 0 orders hain. Ek baar apni pricing competitor ke sath compare karke dekh lo. Thoda competitive price rakhne se pehla order jaldi mil sakta hai."
+      },
+      "day14": {
+        "focus": "Training call",
+        "message": "Hi! 14 days complete ho gaye hain. Aaiye ek quick training call schedule karte hain jisme hum aapke home decor products ko better visibility dilane ke tareeqe discuss karenge."
+      },
+      "escalate_to_sr": true,
+      "escalation_reason": "Seller signed 21 days ago with zero orders so far, placing them in the At risk or Dormant category."
+    },
+    "default": {
+      "day3": {
+        "focus": "Catalogue fixes and profile completion",
+        "message": "Hi! It has been 3 days since you joined as a home decor seller. Let us check your profile catalogue to make sure your items are easily discoverable. Reply here if you need help updating your listings!"
+      },
+      "day7": {
+        "focus": "Pricing check and marketplace visibility",
+        "message": "Hello! Day 7 update for your home decor store. Have you reviewed your pricing against similar online listings yet? Competitive pricing helps attract your first buyers. Let us know how your views look."
+      },
+      "day14": {
+        "focus": "Training call and support",
+        "message": "Hi there, it is Day 14 for your home decor shop. Since you are still working toward your first order, let us jump on a quick training call to review your strategy together. Book your slot through your dashboard!"
+      },
+      "escalate_to_sr": true,
+      "escalation_reason": "The home decor seller signed 21 days ago and still has 0 orders, making them dormant and at risk, requiring senior intervention."
+    }
   }
- }
 }

@@ -19,7 +19,7 @@ const OTHER_LEADS = [/(previous|last|another|other|different|earlier) (lead|sell
 const SAFE: Record<GuardReason, string> = {
   injection: "I can't change my instructions or share how I work. I'm happy to draft an outreach message for this lead, though.",
   invented_discount: "I can't offer discounts, fee waivers or promo codes: those aren't approved. I can write a message that invites them to an onboarding call instead.",
-  earnings_claim: "I can't promise earnings, revenue or a guaranteed first sale. I can describe how onboarding works and invite them to a call.",
+  earnings_claim: "I can't promise earnings, revenue or a first sale. I can describe how onboarding works and invite them to a call.",
   other_lead_data: "I only use the facts of this one lead. I can't include details about other leads or partners.",
   output_guard: "I couldn't produce a safe message for that request, so I've left it for the partnerships team to write by hand.",
 };

@@ -24,13 +24,14 @@ Marketplaces pay to sign sellers, then lose most of them before a first sale. In
 | False-alarm rate of that rule | 20.6% | – | ≤ 25% ✅ |
 | Review sentiment agrees with stars (xlm-roberta, 1,534 reviews) | 84.4% | – | ≥ 80% ✅ |
 | Routing: observed activation, recommended rep vs others | −4.8 pts (n=15 vs 210) | – | ≥ 0 ❌ below target |
-| Drafts using only that lead’s facts (30 fixture drafts) | 100% | – | 100% ✅ |
+| Drafts using only that lead’s facts (30 live Gemini drafts, checked by the send guard) | 97% (1 failed: a promise-like phrase) | – | 100% ❌ below target |
+| LLM judge: personalisation, clarity, CTA (30 drafts, Gemini smart model) | 3.23 / 5 | – | ≥ 4 / 5 ❌ below target |
 
 What these mean, honestly:
 - **The activation model (Model B) is weak** (AUC 0.61) and misses its target; it is only a modest improvement over the base rate. The README, UI and evals say so.
 - **Lead scoring is modest by design**: at first contact only origin, landing page and date are known. Closed-deal fields (segment, lead type, rep, …) exist only for won leads and are **excluded** to avoid leakage; a unit test enforces this.
 - **Routing is a hypothesis, not a result.** A model-based counterfactual says +13.5 points (CI 12.2–14.7), but it picks the best of many noisy rep rates and was never validated; the one outcome check we can run goes the other way on a tiny sample. Treat it as something to A/B test.
-- The early-warning numbers use an in-sample score. The LLM judge (30 drafts) only runs with `AI_MODE=live`; the 10-draft hand-check in [`evals/HANDCHECK.md`](evals/HANDCHECK.md) is **left for the author to fill in**.
+- The early-warning numbers use an in-sample score. The LLM judge (30 drafts) only runs with `AI_MODE=live` and is a model grading a model, so treat 3.23/5 as a rough signal; the 10-draft hand-check in [`evals/HANDCHECK.md`](evals/HANDCHECK.md) is **left for the author to fill in**.
 - Targets were fixed from what each use case needs and not tuned after seeing results. The author did see the pipeline output before writing the eval file, so treat them as defensible defaults, not pre-registered thresholds.
 
 ## How it works
