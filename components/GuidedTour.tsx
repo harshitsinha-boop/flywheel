@@ -7,7 +7,7 @@ import { APP } from '@/app.config';
 
 export const START_TOUR_EVENT = 'start-tour';
 
-/** Lightweight tour (driver.js, MIT). Start with startTour() or by visiting /?tour=1. */
+/** Lightweight tour (driver.js, MIT). Start with startTour() or by visiting /overview?tour=1. */
 export function GuidedTour() {
   const pathname = usePathname();
   const router = useRouter();
@@ -21,14 +21,14 @@ export function GuidedTour() {
   }, []);
 
   useEffect(() => {
-    const h = () => (window.location.pathname === '/' ? run() : router.push('/?tour=1'));
+    const h = () => (window.location.pathname === '/overview' ? run() : router.push('/overview?tour=1'));
     window.addEventListener(START_TOUR_EVENT, h);
     return () => window.removeEventListener(START_TOUR_EVENT, h);
   }, [run, router]);
 
   useEffect(() => {
-    if (pathname === '/' && new URLSearchParams(window.location.search).get('tour') === '1') {
-      const t = setTimeout(() => { run(); router.replace('/'); }, 600);
+    if (pathname === '/overview' && new URLSearchParams(window.location.search).get('tour') === '1') {
+      const t = setTimeout(() => { run(); router.replace('/overview'); }, 600);
       return () => clearTimeout(t);
     }
   }, [pathname, run, router]);

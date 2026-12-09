@@ -14,8 +14,25 @@ export const APP = {
     real: 'Leads, deals, orders and Portuguese reviews are real and anonymised. Models are trained offline on them. Amounts are R$ converted to ₹ at a live Frankfurter rate (toggle to R$).',
     simulated: 'Only 45% of won deals appear in the public orders sample, so “no orders” may mean “not in the sample”. Outreach goes to the owner’s own phone and inbox, standing in for the partner. AI text is a saved demo response unless AI_MODE=live. “Catalogue live” is approximated from first order.',
   },
+  /** The full-viewport landing hero at `/` (copy for the hero; the lede is `agent` above). */
+  landing: {
+    badge: 'Partner acquisition engine',
+    line1: 'Sign the right partners,',
+    muted: 'then get them to a',
+    accent: 'first sale.',
+    primaryCta: 'Take the 60-second tour',
+    secondaryCta: 'Try it yourself',
+    navCta: 'How it works',
+    navLinks: [
+      { href: '/funnel', label: 'Funnel' },
+      { href: '/leads', label: 'Lead inbox' },
+      { href: '/partners', label: 'Onboarding board' },
+      { href: '/economics', label: 'Economics' },
+    ],
+    video: 'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260808_075824_7c8a2ef3-826c-43ca-81a1-162429faa306.mp4',
+  },
   nav: [
-    { href: '/', label: 'Home', icon: 'cilHome' },
+    { href: '/overview', label: 'Overview', icon: 'cilHome' },
     { href: '/funnel', label: 'Funnel', icon: 'cilFilter' },
     { href: '/leads', label: 'Lead inbox', icon: 'cilInbox' },
     { href: '/partners', label: 'Onboarding board', icon: 'cilPeople' },

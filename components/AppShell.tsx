@@ -31,6 +31,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   };
 
   const portUrl = process.env.NEXT_PUBLIC_PORT_URL || '#';
+  // The landing hero at / is full-bleed and has its own navigation: no sidebar, header or footer.
+  if (pathname === '/') return <>{children}</>;
   return (
     <ToastProvider>
       <CurrencyProvider>

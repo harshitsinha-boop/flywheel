@@ -1,9 +1,5 @@
-import { headline, listEvals } from '@/lib/flywheel';
-import { HomeClient } from './HomeClient';
+import { Landing } from '@/components/Landing';
 
-export const dynamic = 'force-dynamic';
-
-export default async function Home() {
-  const [kpi, evals] = await Promise.all([headline().catch(() => null), listEvals().catch(() => [])]);
-  return <HomeClient kpi={kpi} headline={evals.filter((e) => e.headline)} />;
+export default function Home() {
+  return <Landing />;
 }
