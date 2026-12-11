@@ -16,10 +16,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [dark, setDark] = useState(false);
+  const [ready, setReady] = useState(false);
 
   useEffect(() => {
     setDark(document.documentElement.getAttribute('data-coreui-theme') === 'dark');
     setOpen(window.innerWidth >= 992);
+    setReady(true); // mount the sidebar only once its open state is known, so CoreUI does not start it hidden and fight setOpen
   }, []);
   useEffect(() => { if (window.innerWidth < 992) setOpen(false); }, [pathname]);
 
@@ -37,7 +39,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <ToastProvider>
       <CurrencyProvider>
       <a href="#main" className="skip-link">Skip to content</a>
-      <CSidebar className="border-end" colorScheme="dark" position="fixed" visible={open} onVisibleChange={setOpen}>
+      {ready && <CSidebar className="border-end" colorScheme="dark" position="fixed" visible={open} onVisibleChange={setOpen}>
         <CSidebarHeader className="border-bottom">
           <CSidebarBrand as={Link} href="/" className="fw-bold">{APP.name}</CSidebarBrand>
         </CSidebarHeader>
@@ -52,7 +54,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           ))}
         </CSidebarNav>
         <div className="p-3 small text-white-50 border-top">{APP.tagline}</div>
-      </CSidebar>
+      </CSidebar>}
 
       <div className="wrapper d-flex flex-column min-vh-100">
         <CHeader position="sticky" className="mb-4 p-0">

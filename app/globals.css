@@ -15,3 +15,5 @@ body { background: var(--cui-tertiary-bg); }
 .table-responsive { -webkit-overflow-scrolling: touch; }
 .driver-list li { margin-bottom: .5rem; }
 @media (max-width: 575px) { .hero-metric b { font-size: 1.3rem; } }
+/* CoreUI's library CSS sets --cui-sidebar-occupy-start but ships no .wrapper rule, so offset the page content ourselves on desktop. */
+@media (min-width: 992px) { .wrapper { padding-inline-start: var(--cui-sidebar-occupy-start, 0); transition: padding-inline-start .15s; } }
